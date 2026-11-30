@@ -1,5 +1,11 @@
 [
  {
+  "title": "Notice: Apply for the Heat Network Efficiency Scheme (HNES) Round 14",
+  "date": "2026-11-30T00:01:04Z",
+  "url": "https://www.gov.uk/government/publications/heat-network-efficiency-scheme-hnes",
+  "source": "Energy Security & Net Zero"
+ },
+ {
   "title": "Guidance: Determinations of the UK ETS carbon price",
   "date": "2026-11-27T17:15:00Z",
   "url": "https://www.gov.uk/government/publications/determinations-of-the-uk-ets-carbon-price",
@@ -261,12 +267,6 @@
   "title": "Domestic energy price indices",
   "date": "2026-11-26T09:30:22Z",
   "url": "https://www.gov.uk/government/statistical-data-sets/monthly-domestic-energy-price-statistics",
-  "source": "Energy Security & Net Zero"
- },
- {
-  "title": "Monthly and annual prices of road fuels and petroleum products",
-  "date": "2026-11-26T09:30:22Z",
-  "url": "https://www.gov.uk/government/statistical-data-sets/oil-and-petroleum-products-monthly-statistics",
   "source": "Energy Security & Net Zero"
  }
 ]
