@@ -1,21 +1,189 @@
 [
  {
+  "title": "British AI to strengthen defence and cut government costs",
+  "date": "2026-12-02T00:01:03Z",
+  "url": "https://www.gov.uk/government/news/british-ai-to-strengthen-defence-and-cut-government-costs",
+  "source": "HM Treasury"
+ },
+ {
+  "title": "Guidance: PAYE  expenses and benefits submissions: generic specifications",
+  "date": "2026-12-01T16:48:43Z",
+  "url": "https://www.gov.uk/government/publications/paye-expenses-and-benefits-submissions-generic-specifications",
+  "source": "HMRC"
+ },
+ {
+  "title": "Guidance: Enterprise Management Incentives (EMI): end of year return template and guidance notes",
+  "date": "2026-12-01T16:31:43Z",
+  "url": "https://www.gov.uk/government/publications/enterprise-management-incentives-end-of-year-template",
+  "source": "HMRC"
+ },
+ {
+  "title": "Make a subject access request to HMRC",
+  "date": "2026-12-01T15:29:55Z",
+  "url": "https://www.gov.uk/guidance/hmrc-subject-access-request",
+  "source": "HMRC"
+ },
+ {
+  "title": "Guidance: Automatic Exchange of Information Privacy Notice",
+  "date": "2026-12-01T15:20:49Z",
+  "url": "https://www.gov.uk/government/publications/automatic-exchange-of-information-privacy-notice",
+  "source": "HMRC"
+ },
+ {
+  "title": "Guidance: Standards for official statistics published by DESNZ",
+  "date": "2026-12-01T15:11:55Z",
+  "url": "https://www.gov.uk/government/publications/standards-for-official-statistics-published-by-desnz",
+  "source": "Energy Security & Net Zero"
+ },
+ {
+  "title": "Statistics at DESNZ",
+  "date": "2026-12-01T15:09:24Z",
+  "url": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero/about/statistics",
+  "source": "Energy Security & Net Zero"
+ },
+ {
+  "title": "Compliance Handbook",
+  "date": "2026-12-01T14:54:28Z",
+  "url": "https://www.gov.uk/hmrc-internal-manuals/compliance-handbook",
+  "source": "HMRC"
+ },
+ {
+  "title": "Guns, knives, swords and other offensive weapons: UK border control",
+  "date": "2026-12-01T14:51:52Z",
+  "url": "https://www.gov.uk/guidance/import-controls-on-offensive-weapons",
+  "source": "HMRC"
+ },
+ {
+  "title": "Start or end an exception to mandatory payrolling of benefits",
+  "date": "2026-12-01T14:41:10Z",
+  "url": "https://www.gov.uk/guidance/start-or-end-an-exception-to-mandatory-payrolling-of-benefits",
+  "source": "HMRC"
+ },
+ {
+  "title": "Official Statistics: DESNZ Public Attitudes Tracker: Summer 2027",
+  "date": "2026-12-01T13:56:20Z",
+  "url": "https://www.gov.uk/government/statistics/announcements/desnz-public-attitudes-tracker-summer-2027",
+  "source": "Energy Security & Net Zero"
+ },
+ {
+  "title": "Official Statistics: DESNZ Public Attitudes Tracker: Winter 2027",
+  "date": "2026-12-01T13:55:53Z",
+  "url": "https://www.gov.uk/government/statistics/announcements/desnz-public-attitudes-tracker-winter-2027",
+  "source": "Energy Security & Net Zero"
+ },
+ {
+  "title": "Official Statistics: DESNZ Public Attitudes Tracker: Spring 2027",
+  "date": "2026-12-01T13:55:14Z",
+  "url": "https://www.gov.uk/government/statistics/announcements/desnz-public-attitudes-tracker-spring-2027",
+  "source": "Energy Security & Net Zero"
+ },
+ {
+  "title": "Official Statistics: DESNZ Public Attitudes Tracker: Winter 2026",
+  "date": "2026-12-01T13:54:43Z",
+  "url": "https://www.gov.uk/government/statistics/announcements/desnz-public-attitudes-tracker-winter-2026",
+  "source": "Energy Security & Net Zero"
+ },
+ {
+  "title": "Guidance: Insolvency practitioner bulletin 3 (2026): changes to how post deregistration VAT is claimed and repaid",
+  "date": "2026-12-01T12:58:07Z",
+  "url": "https://www.gov.uk/government/publications/insolvency-practitioner-bulletin-3-2026-changes-to-how-post-deregistration-vat-is-claimed-and-repaid",
+  "source": "HMRC"
+ },
+ {
+  "title": "VAT Registration",
+  "date": "2026-12-01T12:30:20Z",
+  "url": "https://www.gov.uk/hmrc-internal-manuals/vat-registration-manual",
+  "source": "HMRC"
+ },
+ {
+  "title": "Guidance: Automatic Exchange of Information (AEOI): service availability and issues",
+  "date": "2026-12-01T12:13:07Z",
+  "url": "https://www.gov.uk/government/publications/automatic-exchange-of-information-aeoi-service-availability-and-issues",
+  "source": "HMRC"
+ },
+ {
+  "title": "How to report Automatic Exchange of Information",
+  "date": "2026-12-01T12:11:27Z",
+  "url": "https://www.gov.uk/guidance/how-to-report-automatic-exchange-of-information",
+  "source": "HMRC"
+ },
+ {
+  "title": "Notice: Notice IPT1: Insurance Premium Tax",
+  "date": "2026-12-01T11:47:41Z",
+  "url": "https://www.gov.uk/government/publications/notice-ipt-1-insurance-premium-tax",
+  "source": "HMRC"
+ },
+ {
+  "title": "VAT Sailaway Boat Scheme",
+  "date": "2026-12-01T11:00:59Z",
+  "url": "https://www.gov.uk/hmrc-internal-manuals/vat-sailaway-boat-scheme",
+  "source": "HMRC"
+ },
+ {
+  "title": "Check genuine HMRC contact that uses more than one communication method",
+  "date": "2026-12-01T10:43:14Z",
+  "url": "https://www.gov.uk/guidance/check-genuine-hmrc-contact-that-uses-more-than-one-communication-method",
+  "source": "HMRC"
+ },
+ {
+  "title": "Notice: UK carbon management innovation challenge",
+  "date": "2026-12-01T10:36:31Z",
+  "url": "https://www.gov.uk/government/publications/uk-carbon-management-innovation-challenge",
+  "source": "Energy Security & Net Zero"
+ },
+ {
+  "title": "Rates and thresholds for employers 2026 to 2027",
+  "date": "2026-12-01T10:32:59Z",
+  "url": "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027",
+  "source": "HMRC"
+ },
+ {
+  "title": "Use software to help complete your Self Assessment tax return",
+  "date": "2026-12-01T10:26:56Z",
+  "url": "https://www.gov.uk/guidance/use-software-to-help-complete-your-self-assessment-tax-return",
+  "source": "HMRC"
+ },
+ {
+  "title": "Economic Crime Supervision Handbook",
+  "date": "2026-12-01T10:18:05Z",
+  "url": "https://www.gov.uk/hmrc-internal-manuals/economic-crime-supervision-handbook",
+  "source": "HMRC"
+ },
+ {
+  "title": "Check if a business is registered for money laundering supervision",
+  "date": "2026-12-01T10:15:39Z",
+  "url": "https://www.gov.uk/guidance/money-laundering-regulations-supervised-business-register",
+  "source": "HMRC"
+ },
+ {
+  "title": "Tech companies urged to step up action to protect Brits from online scams",
+  "date": "2026-12-01T09:48:43Z",
+  "url": "https://www.gov.uk/government/news/tech-companies-urged-to-step-up-action-to-protect-brits-from-online-scams",
+  "source": "HM Treasury"
+ },
+ {
+  "title": "Accredited official statistics: Weekly road fuel prices",
+  "date": "2026-12-01T09:30:02Z",
+  "url": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices",
+  "source": "Energy Security & Net Zero"
+ },
+ {
+  "title": "Transparency data: HMRC: spending over £500, October 2026",
+  "date": "2026-12-01T09:30:01Z",
+  "url": "https://www.gov.uk/government/publications/hmrc-spending-over-500-october-2026",
+  "source": "HMRC"
+ },
+ {
+  "title": "Check the recognised overseas pension schemes notification list",
+  "date": "2026-12-01T09:29:47Z",
+  "url": "https://www.gov.uk/guidance/check-the-recognised-overseas-pension-schemes-notification-list",
+  "source": "HMRC"
+ },
+ {
   "title": "Tens of thousands of clean energy roles for British NEETs",
   "date": "2026-11-30T17:23:44Z",
   "url": "https://www.gov.uk/government/news/tens-of-thousands-of-clean-energy-roles-for-british-neets",
   "source": "Energy Security & Net Zero"
- },
- {
-  "title": "Register to declare goods moving to or from Northern Ireland using the Trader Support Service (TSS)",
-  "date": "2026-11-30T17:00:47Z",
-  "url": "https://www.gov.uk/guidance/trader-support-service",
-  "source": "HMRC"
- },
- {
-  "title": "Declare goods that you're moving to or from Northern Ireland using the Trader Support Service (TSS)",
-  "date": "2026-11-30T17:00:31Z",
-  "url": "https://www.gov.uk/guidance/declare-goods-that-youre-moving-to-or-from-northern-ireland-using-the-trader-support-service-tss",
-  "source": "HMRC"
  },
  {
   "title": "UK Emissions Trading Scheme: Regional aviation connectivity",
@@ -48,130 +216,16 @@
   "source": "Energy Security & Net Zero"
  },
  {
-  "title": "International Manual",
-  "date": "2026-11-30T16:28:53Z",
-  "url": "https://www.gov.uk/hmrc-internal-manuals/international-manual",
-  "source": "HMRC"
- },
- {
   "title": "Guidance: Contingent liability approval framework",
   "date": "2026-11-30T15:22:56Z",
   "url": "https://www.gov.uk/government/publications/contingent-liability-approval-framework",
   "source": "HM Treasury"
  },
  {
-  "title": "Notice: Excise Notice LFT1: a general guide to Landfill Tax",
-  "date": "2026-11-30T15:13:17Z",
-  "url": "https://www.gov.uk/government/publications/excise-notice-lft1-a-general-guide-to-landfill-tax",
-  "source": "HMRC"
- },
- {
-  "title": "Accredited official statistics: Road fuel prices: 30 November 2026",
-  "date": "2026-11-30T14:45:10Z",
-  "url": "https://www.gov.uk/government/statistics/announcements/road-fuel-prices-30-november-2026",
-  "source": "Energy Security & Net Zero"
- },
- {
-  "title": "Economic Crime Supervision Handbook",
-  "date": "2026-11-30T14:35:17Z",
-  "url": "https://www.gov.uk/hmrc-internal-manuals/economic-crime-supervision-handbook",
-  "source": "HMRC"
- },
- {
-  "title": "Notice: Vaping Products Duty and Vaping Duty Stamps: Force of Law Notice",
-  "date": "2026-11-30T14:10:51Z",
-  "url": "https://www.gov.uk/government/publications/vaping-products-duty-and-vaping-duty-stamps-force-of-law-notice",
-  "source": "HMRC"
- },
- {
-  "title": "Digital reporting for Lifetime ISAs",
-  "date": "2026-11-30T14:10:20Z",
-  "url": "https://www.gov.uk/guidance/digital-reporting-for-lifetime-isas",
-  "source": "HMRC"
- },
- {
-  "title": "Vaping Products Duty and Vaping Duty Stamps guidance",
-  "date": "2026-11-30T13:47:49Z",
-  "url": "https://www.gov.uk/hmrc-internal-manuals/vaping-products-duty-and-vaping-duty-stamps-guidance",
-  "source": "HMRC"
- },
- {
-  "title": "How vaping duty stamps work",
-  "date": "2026-11-30T13:06:25Z",
-  "url": "https://www.gov.uk/guidance/how-vaping-duty-stamps-work",
-  "source": "HMRC"
- },
- {
-  "title": "Guidance: External temporary storage facilities codes for Data Element 5/23 of the Customs Declaration Service",
-  "date": "2026-11-30T12:47:06Z",
-  "url": "https://www.gov.uk/government/publications/external-temporary-storage-facilities-codes-for-data-element-523-of-the-customs-declaration-service",
-  "source": "HMRC"
- },
- {
-  "title": "Guidance: List of approved professional organisations and learned societies (List 3)",
-  "date": "2026-11-30T12:44:36Z",
-  "url": "https://www.gov.uk/government/publications/professional-bodies-approved-for-tax-relief-list-3",
-  "source": "HMRC"
- },
- {
-  "title": "Customs CDS Volume 3 Tariff, Step-by-Step Guide",
-  "date": "2026-11-30T11:58:54Z",
-  "url": "https://www.gov.uk/hmrc-internal-manuals/customs-cds-volume-3-tariff-step-by-step-guide",
-  "source": "HMRC"
- },
- {
-  "title": "Pay your Economic Crime Levy",
-  "date": "2026-11-30T11:56:14Z",
-  "url": "https://www.gov.uk/guidance/pay-your-economic-crime-levy",
-  "source": "HMRC"
- },
- {
-  "title": "Pay Pillar 2 top-up taxes (Domestic Top-up Tax and Multinational Top-up Tax)",
-  "date": "2026-11-30T11:52:49Z",
-  "url": "https://www.gov.uk/guidance/pay-pillar-2-top-up-taxes-domestic-top-up-tax-and-multinational-top-up-tax",
-  "source": "HMRC"
- },
- {
-  "title": "How to register and use the Excise Movement and Control System",
-  "date": "2026-11-30T11:42:54Z",
-  "url": "https://www.gov.uk/guidance/excise-movement-and-control-system-how-to-register-and-use",
-  "source": "HMRC"
- },
- {
-  "title": "Check genuine HMRC contact that uses more than one communication method",
-  "date": "2026-11-30T11:35:54Z",
-  "url": "https://www.gov.uk/guidance/check-genuine-hmrc-contact-that-uses-more-than-one-communication-method",
-  "source": "HMRC"
- },
- {
-  "title": "Correspondence: Edition 9: Making Tax Digital for Income Tax — software developer newsletter",
-  "date": "2026-11-30T11:07:49Z",
-  "url": "https://www.gov.uk/government/publications/edition-9-making-tax-digital-for-income-tax-software-developer-newsletter",
-  "source": "HMRC"
- },
- {
-  "title": "Pay excise duty without a guarantee",
-  "date": "2026-11-30T11:00:33Z",
-  "url": "https://www.gov.uk/guidance/pay-excise-duty-without-a-guarantee",
-  "source": "HMRC"
- },
- {
   "title": "Office for Budget Responsibility appoints two new non-executive members",
   "date": "2026-11-30T11:00:00Z",
   "url": "https://www.gov.uk/government/news/office-for-budget-responsibility-appoints-two-new-non-executive-members--2",
   "source": "HM Treasury"
- },
- {
-  "title": "Apply to claim compensation for Childcare service issues",
-  "date": "2026-11-30T10:37:34Z",
-  "url": "https://www.gov.uk/guidance/apply-to-claim-compensation-for-childcare-service-issues",
-  "source": "HMRC"
- },
- {
-  "title": "Pensions Tax Manual",
-  "date": "2026-11-30T10:21:30Z",
-  "url": "https://www.gov.uk/hmrc-internal-manuals/pensions-tax-manual",
-  "source": "HMRC"
  },
  {
   "title": "Notice: Green Gas Support Scheme (GGSS): expenditure forecast statements and tariff change notices",
@@ -214,59 +268,5 @@
   "date": "2026-11-27T17:15:00Z",
   "url": "https://www.gov.uk/government/publications/determinations-of-the-uk-ets-carbon-price",
   "source": "Energy Security & Net Zero"
- },
- {
-  "title": "Policy paper: Economic Evidence to the Pay Review Bodies: 2027-28 Pay Round",
-  "date": "2026-11-27T16:36:00Z",
-  "url": "https://www.gov.uk/government/publications/economic-evidence-to-the-pay-review-bodies-2027-28-pay-round",
-  "source": "HM Treasury"
- },
- {
-  "title": "IFRS 18 Exposure Draft",
-  "date": "2026-11-27T16:15:05Z",
-  "url": "https://www.gov.uk/government/consultations/ifrs-18-presentation-and-disclosure-in-financial-statements-exposure-draft",
-  "source": "HM Treasury"
- },
- {
-  "title": "Corporate report: FRAB minutes and associated papers: 19 November 2026",
-  "date": "2026-11-27T11:41:19Z",
-  "url": "https://www.gov.uk/government/publications/frab-minutes-and-associated-papers-19-november-2026",
-  "source": "HM Treasury"
- },
- {
-  "title": "Correspondence: Government correspondence on the regulation of actuaries",
-  "date": "2026-11-27T11:35:15Z",
-  "url": "https://www.gov.uk/government/publications/government-correspondence-on-the-regulation-of-actuaries",
-  "source": "HM Treasury"
- },
- {
-  "title": "Economic Secretary to the Treasury speech at TechUK",
-  "date": "2026-11-26T14:26:16Z",
-  "url": "https://www.gov.uk/government/speeches/economic-secretary-to-the-treasury-speech-at-techuk",
-  "source": "HM Treasury"
- },
- {
-  "title": "Policy paper: Treasury Minutes – November 2026",
-  "date": "2026-11-26T14:03:07Z",
-  "url": "https://www.gov.uk/government/publications/treasury-minutes-november-2026",
-  "source": "HM Treasury"
- },
- {
-  "title": "Notice: Heat Pump Ready Programme: successful projects",
-  "date": "2026-11-26T11:08:12Z",
-  "url": "https://www.gov.uk/government/publications/heat-pump-ready-programme-successful-projects",
-  "source": "Energy Security & Net Zero"
- },
- {
-  "title": "Future regulatory regime for benchmarks and benchmark administrators",
-  "date": "2026-11-26T11:00:00Z",
-  "url": "https://www.gov.uk/government/consultations/future-regulatory-regime-for-benchmarks-and-benchmark-administrators",
-  "source": "HM Treasury"
- },
- {
-  "title": "Tariffs cut to give breathing space to families with the food shop",
-  "date": "2026-11-26T10:58:04Z",
-  "url": "https://www.gov.uk/government/news/tariffs-cut-to-give-breathing-space-to-families-with-the-food-shop",
-  "source": "HM Treasury"
  }
 ]
