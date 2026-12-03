@@ -14,7 +14,7 @@
  "limitations": "Policy rate, not a consumer rate.",
  "coverage": [
   "1990",
-  "2025"
+  "2026"
  ],
  "source_release": "",
  "next_release": "",
@@ -57,14 +57,9 @@
   "2022": 1.45738,
   "2023": 4.676038,
   "2024": 5.108135,
-  "2025": 4.253522
+  "2025": 4.253522,
+  "2026": 3.78869
  },
- "partial": {
-  "2026": {
-   "mean": 3.769481,
-   "months": 11,
-   "last": "2026-11"
-  }
- },
- "last_updated": "2026-12-02"
+ "partial": {},
+ "last_updated": "2026-12-03"
 }

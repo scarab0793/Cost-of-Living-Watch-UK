@@ -1,5 +1,14 @@
 [
  {
+  "id": "bank_rate",
+  "date": "2026-12-03",
+  "added": [
+   "2026"
+  ],
+  "revised": {},
+  "removed": []
+ },
+ {
   "id": "house_price_united-kingdom",
   "date": "2026-11-18",
   "added": [],

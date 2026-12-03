@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-02",
+ "checked": "2026-12-03",
  "series_ok": 56,
  "series_failed": 0,
  "failed_ids": [],
@@ -402,10 +402,10 @@
   },
   "bank_rate": {
    "ok": true,
-   "obs": 36,
+   "obs": 37,
    "coverage": [
     "1990",
-    "2025"
+    "2026"
    ],
    "warnings": [
     "large jump 2021->2022: 0.105952 -> 1.45738 (kept, flagged)"
