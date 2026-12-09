@@ -1,99 +1,189 @@
 [
  {
-  "title": "VAT Registration",
-  "date": "2026-12-08T16:12:11Z",
-  "url": "https://www.gov.uk/hmrc-internal-manuals/vat-registration-manual",
+  "title": "Accredited official statistics: UK regional trade in goods statistics, third quarter, July to September 2026",
+  "date": "2026-12-09T15:58:30Z",
+  "url": "https://www.gov.uk/government/statistics/announcements/uk-regional-trade-in-goods-statistics-third-quarter-july-to-september-2026",
   "source": "HMRC"
  },
  {
-  "title": "HMRC email updates, videos and webinars for money laundering supervision",
-  "date": "2026-12-08T15:40:19Z",
-  "url": "https://www.gov.uk/guidance/hmrc-email-updates-videos-and-webinars-for-money-laundering-supervision",
+  "title": "HMRC email updates, videos and webinars for Self Assessment",
+  "date": "2026-12-09T15:36:30Z",
+  "url": "https://www.gov.uk/guidance/help-and-support-for-self-assessment",
   "source": "HMRC"
  },
  {
-  "title": "Alcohol Wholesaler Registration Scheme: register as an alcohol wholesaler or producer",
-  "date": "2026-12-08T15:00:25Z",
-  "url": "https://www.gov.uk/guidance/alcohol-wholesaler-registration-scheme-awrs-apply-to-register",
+  "title": "Business Income Manual",
+  "date": "2026-12-09T15:24:30Z",
+  "url": "https://www.gov.uk/hmrc-internal-manuals/business-income-manual",
   "source": "HMRC"
  },
  {
-  "title": "Notice: Excise Notice 2002: Alcohol Wholesaler Registration Scheme",
-  "date": "2026-12-08T14:58:43Z",
-  "url": "https://www.gov.uk/government/publications/excise-notice-2002-alcohol-wholesaler-registration-scheme",
+  "title": "Corporate report: Statutory security of supply report: 2026",
+  "date": "2026-12-09T15:13:51Z",
+  "url": "https://www.gov.uk/government/publications/statutory-security-of-supply-report-2026",
+  "source": "Energy Security & Net Zero"
+ },
+ {
+  "title": "Form: Defer payment of Class 1 National Insurance contributions (CA72A)",
+  "date": "2026-12-09T14:21:58Z",
+  "url": "https://www.gov.uk/government/publications/national-insurance-application-for-deferment-of-payment-of-class-1-national-insurance-contributions-ca72a",
+  "source": "HMRC"
+ },
+ {
+  "title": "Send an excise duty return as a registered or certified consignee in Northern Ireland",
+  "date": "2026-12-09T14:20:13Z",
+  "url": "https://www.gov.uk/guidance/send-a-return-of-excise-duty-for-registered-consignees-or-certified-consignees-in-northern-ireland",
+  "source": "HMRC"
+ },
+ {
+  "title": "Imported Carbon Border Adjustment (CBAM) goods that may not contribute towards the registration threshold",
+  "date": "2026-12-09T14:16:08Z",
+  "url": "https://www.gov.uk/guidance/imported-carbon-border-adjustment-cbam-goods-that-may-not-contribute-towards-the-registration-threshold",
+  "source": "HMRC"
+ },
+ {
+  "title": "Guidance: Intrastat: service availability and issues",
+  "date": "2026-12-09T13:13:04Z",
+  "url": "https://www.gov.uk/government/publications/intrastat-is2-service-availability-and-issues",
+  "source": "HMRC"
+ },
+ {
+  "title": "Guidance: Digital platform reporting: service availability and issues",
+  "date": "2026-12-09T13:07:02Z",
+  "url": "https://www.gov.uk/government/publications/digital-platform-reporting-service-availability-and-issues",
+  "source": "HMRC"
+ },
+ {
+  "title": "Independent experts appointed to recover public money taken by Covid fraudsters",
+  "date": "2026-12-09T12:30:05Z",
+  "url": "https://www.gov.uk/government/news/independent-experts-appointed-to-recover-public-money-taken-by-covid-fraudsters",
+  "source": "HM Treasury"
+ },
+ {
+  "title": "Guidance: Standards for official statistics published by DESNZ",
+  "date": "2026-12-09T12:24:02Z",
+  "url": "https://www.gov.uk/government/publications/standards-for-official-statistics-published-by-desnz",
+  "source": "Energy Security & Net Zero"
+ },
+ {
+  "title": "Accredited official statistics: Renewables obligation: certificates and generation - August 2026",
+  "date": "2026-12-09T12:22:21Z",
+  "url": "https://www.gov.uk/government/statistics/announcements/renewables-obligation-certificates-and-generation-august-2026",
+  "source": "Energy Security & Net Zero"
+ },
+ {
+  "title": "Policy paper: Specialised Committee on Participation in Union Programmes Provisional Agenda 10 December 2026",
+  "date": "2026-12-09T12:00:11Z",
+  "url": "https://www.gov.uk/government/publications/specialised-committee-on-participation-in-union-programmes-provisional-agenda-10-december-2026",
+  "source": "HM Treasury"
+ },
+ {
+  "title": "Form: Excise movements: notice of intention to claim drawback (EX75)",
+  "date": "2026-12-09T11:27:02Z",
+  "url": "https://www.gov.uk/government/publications/excise-movements-notice-of-intention-to-claim-drawback-ex75",
+  "source": "HMRC"
+ },
+ {
+  "title": "UK Trade Tariff: duty suspensions and autonomous tariff quotas",
+  "date": "2026-12-09T11:00:05Z",
+  "url": "https://www.gov.uk/guidance/duty-suspensions-and-tariff-quotas",
+  "source": "HMRC"
+ },
+ {
+  "title": "Have you had a new baby this Christmas? Don’t miss out on your Child Benefit",
+  "date": "2026-12-09T10:13:50Z",
+  "url": "https://www.gov.uk/government/news/have-you-had-a-new-baby-this-christmas-dont-miss-out-on-your-child-benefit",
+  "source": "HMRC"
+ },
+ {
+  "title": "Offshore penalties reform",
+  "date": "2026-12-09T10:07:34Z",
+  "url": "https://www.gov.uk/government/consultations/offshore-penalties-reform",
+  "source": "HMRC"
+ },
+ {
+  "title": "Policy paper: Radioactive substances: common framework",
+  "date": "2026-12-09T10:04:29Z",
+  "url": "https://www.gov.uk/government/publications/radioactive-substances-common-framework--2",
+  "source": "Energy Security & Net Zero"
+ },
+ {
+  "title": "Guidance: Employer Bulletin: December 2026",
+  "date": "2026-12-09T10:00:01Z",
+  "url": "https://www.gov.uk/government/publications/employer-bulletin-december-2026",
+  "source": "HMRC"
+ },
+ {
+  "title": "Research: Research into awareness of MTD and campaign effectiveness",
+  "date": "2026-12-09T09:30:00Z",
+  "url": "https://www.gov.uk/government/publications/research-into-awareness-of-mtd-and-campaign-effectiveness",
+  "source": "HMRC"
+ },
+ {
+  "title": "Research: MTD for Income Tax Baseline Survey (£50,000+)",
+  "date": "2026-12-09T09:30:00Z",
+  "url": "https://www.gov.uk/government/publications/mtd-for-income-tax-baseline-survey-50000",
+  "source": "HMRC"
+ },
+ {
+  "title": "Research: MTD for Income Tax Baseline Survey (£30,000 to £50,000)",
+  "date": "2026-12-09T09:30:00Z",
+  "url": "https://www.gov.uk/government/publications/mtd-for-income-tax-baseline-survey-30000-to-50000",
+  "source": "HMRC"
+ },
+ {
+  "title": "Pay Vaping Products Duty",
+  "date": "2026-12-09T09:26:02Z",
+  "url": "https://www.gov.uk/guidance/pay-vaping-products-duty",
+  "source": "HMRC"
+ },
+ {
+  "title": "Enquiry Manual",
+  "date": "2026-12-09T09:03:05Z",
+  "url": "https://www.gov.uk/hmrc-internal-manuals/enquiry-manual",
+  "source": "HMRC"
+ },
+ {
+  "title": "Software developers supporting presentation of goods notifications",
+  "date": "2026-12-09T08:44:29Z",
+  "url": "https://www.gov.uk/guidance/software-developers-supporting-presentation-of-goods-notifications",
+  "source": "HMRC"
+ },
+ {
+  "title": "Corrections and adjustments",
+  "date": "2026-12-09T08:36:27Z",
+  "url": "https://www.gov.uk/guidance/draft-guidance-and-legislation-to-aid-preparation-for-reporting-benefits-in-kind-in-real-time/corrections-and-adjustments",
   "source": "HMRC"
  },
  {
   "title": "Statutory guidance: Reference Document for The Customs Tariff (Establishment) (EU Exit) Regulations 2020",
   "date": "2026-12-08T14:54:34Z",
   "url": "https://www.gov.uk/government/publications/reference-document-for-the-customs-tariff-establishment-eu-exit-regulations-2020",
-  "source": "HMRC"
+  "source": "HM Treasury"
  },
  {
   "title": "Statutory guidance: Reference Documents for The Customs Tariff (Suspension of Import Duty Rates) (EU Exit) Regulations 2020",
   "date": "2026-12-08T14:54:27Z",
   "url": "https://www.gov.uk/government/publications/reference-documents-for-the-customs-tariff-suspension-of-import-duty-rates-eu-exit-regulations-2020",
-  "source": "HMRC"
+  "source": "HM Treasury"
  },
  {
   "title": "Statutory guidance: Reference document for authorised use: eligible goods and authorised uses",
   "date": "2026-12-08T14:54:21Z",
   "url": "https://www.gov.uk/government/publications/authorised-use-eligible-goods-and-authorised-uses",
-  "source": "HMRC"
+  "source": "HM Treasury"
  },
  {
   "title": "Statutory guidance: Reference documents for The Customs (Reliefs from a Liability to Import Duty and Miscellaneous Amendments) (EU Exit) Regulations 2020",
   "date": "2026-12-08T14:54:13Z",
   "url": "https://www.gov.uk/government/publications/reference-documents-for-the-customs-reliefs-from-a-liability-to-import-duty-and-miscellaneous-amendments-eu-exit-regulations-2020",
-  "source": "HMRC"
+  "source": "HM Treasury"
  },
  {
   "title": "Statutory guidance: Reference Documents for The Customs Tariff (Preferential Trade Arrangements) (EU Exit) Regulations 2020",
   "date": "2026-12-08T14:54:01Z",
   "url": "https://www.gov.uk/government/publications/reference-documents-for-the-customs-tariff-preferential-trade-arrangements-eu-exit-regulations-2020",
-  "source": "HMRC"
- },
- {
-  "title": "Claim a refund for an overpayment of Vaping Products Duty",
-  "date": "2026-12-08T12:50:01Z",
-  "url": "https://www.gov.uk/guidance/claim-a-refund-for-an-overpayment-of-vaping-products-duty",
-  "source": "HMRC"
- },
- {
-  "title": "VAT Input Tax",
-  "date": "2026-12-08T12:31:25Z",
-  "url": "https://www.gov.uk/hmrc-internal-manuals/vat-input-tax",
-  "source": "HMRC"
- },
- {
-  "title": "Capital Gains Manual",
-  "date": "2026-12-08T11:55:51Z",
-  "url": "https://www.gov.uk/hmrc-internal-manuals/capital-gains-manual",
-  "source": "HMRC"
- },
- {
-  "title": "HMRC email updates, videos and webinars if you’re self-employed",
-  "date": "2026-12-08T10:51:53Z",
-  "url": "https://www.gov.uk/guidance/help-and-support-if-youre-self-employed",
-  "source": "HMRC"
- },
- {
-  "title": "VAT Assessments and Error Correction",
-  "date": "2026-12-08T10:10:58Z",
-  "url": "https://www.gov.uk/hmrc-internal-manuals/vat-assessments-and-error-correction",
-  "source": "HMRC"
- },
- {
-  "title": "Guidance: Local Test Service and LTS update manager",
-  "date": "2026-12-08T09:51:25Z",
-  "url": "https://www.gov.uk/government/publications/local-test-service-and-lts-update-manager",
-  "source": "HMRC"
- },
- {
-  "title": "HMRC email updates, videos and webinars for Self Assessment",
-  "date": "2026-12-08T09:42:15Z",
-  "url": "https://www.gov.uk/guidance/help-and-support-for-self-assessment",
-  "source": "HMRC"
+  "source": "HM Treasury"
  },
  {
   "title": "Accredited official statistics: Weekly road fuel prices",
@@ -102,34 +192,10 @@
   "source": "Energy Security & Net Zero"
  },
  {
-  "title": "Decision: CIL Appeal 1890217 — 29 October 26 — buildings changed to new homes",
-  "date": "2026-12-08T09:30:07Z",
-  "url": "https://www.gov.uk/government/publications/cil-appeal-1890217-29-october-26-buildings-changed-to-new-homes",
-  "source": "HMRC"
- },
- {
-  "title": "Decision: CIL Appeal 1895626 — 21 October 26 — extensions to building",
-  "date": "2026-12-08T09:30:07Z",
-  "url": "https://www.gov.uk/government/publications/cil-appeal-1895626-21-october-26-extensions-to-building",
-  "source": "HMRC"
- },
- {
-  "title": "Decision: CIL Appeal 1896917 — 07 October 26 — conversion to 4 flats",
-  "date": "2026-12-08T09:30:06Z",
-  "url": "https://www.gov.uk/government/publications/cil-appeal-1896917-07-october-26-conversion-to-4-flats",
-  "source": "HMRC"
- },
- {
   "title": "Guidance: UK ETS: Activity level report template",
   "date": "2026-12-08T09:15:06Z",
   "url": "https://www.gov.uk/government/publications/uk-ets-activity-level-report-template",
   "source": "Energy Security & Net Zero"
- },
- {
-  "title": "International Exchange of Information Manual",
-  "date": "2026-12-08T09:04:11Z",
-  "url": "https://www.gov.uk/hmrc-internal-manuals/international-exchange-of-information",
-  "source": "HMRC"
  },
  {
   "title": "Official Statistics: Heat pump deployment statistics: September 2026",
@@ -151,7 +217,7 @@
  },
  {
   "title": "Policy paper: Contracts for Difference and Capacity Market scheme update 2026",
-  "date": "2026-12-07T12:36:56Z",
+  "date": "2026-12-07T12:36:00Z",
   "url": "https://www.gov.uk/government/publications/contracts-for-difference-and-capacity-market-scheme-update-2026",
   "source": "Energy Security & Net Zero"
  },
@@ -202,71 +268,5 @@
   "date": "2026-12-04T17:18:00Z",
   "url": "https://www.gov.uk/government/news/chancellor-ends-decades-long-injustice-for-former-miners-with-12bn-pension-scheme-transfer",
   "source": "HM Treasury"
- },
- {
-  "title": "Britain backs super batteries and first pumped hydro in 40 years",
-  "date": "2026-12-04T07:55:49Z",
-  "url": "https://www.gov.uk/government/news/britain-backs-super-batteries-and-first-pumped-hydro-in-40-years",
-  "source": "Energy Security & Net Zero"
- },
- {
-  "title": "Transparency data: DESNZ: spending over £500, July 2024",
-  "date": "2026-12-03T16:07:43Z",
-  "url": "https://www.gov.uk/government/publications/desnz-spending-over-500-july-2024",
-  "source": "Energy Security & Net Zero"
- },
- {
-  "title": "Transparency data: DESNZ: spending over £500, November 2025",
-  "date": "2026-12-03T16:04:16Z",
-  "url": "https://www.gov.uk/government/publications/desnz-spending-over-500-november-2025",
-  "source": "Energy Security & Net Zero"
- },
- {
-  "title": "Transparency data: DESNZ: spending over £500, June 2025",
-  "date": "2026-12-03T16:03:45Z",
-  "url": "https://www.gov.uk/government/publications/desnz-spending-over-500-june-2025",
-  "source": "Energy Security & Net Zero"
- },
- {
-  "title": "Transparency data: DESNZ: spending over £500, September 2025",
-  "date": "2026-12-03T16:03:25Z",
-  "url": "https://www.gov.uk/government/publications/desnz-spending-over-500-september-2025",
-  "source": "Energy Security & Net Zero"
- },
- {
-  "title": "Transparency data: DESNZ: spending over £500, January 2025",
-  "date": "2026-12-03T16:03:05Z",
-  "url": "https://www.gov.uk/government/publications/desnz-spending-over-500-january-2025",
-  "source": "Energy Security & Net Zero"
- },
- {
-  "title": "Transparency data: DESNZ: spending over £500, October 2024",
-  "date": "2026-12-03T16:02:37Z",
-  "url": "https://www.gov.uk/government/publications/desnz-spending-over-500-october-2024",
-  "source": "Energy Security & Net Zero"
- },
- {
-  "title": "Transparency data: DESNZ: spending over £500, August 2024",
-  "date": "2026-12-03T16:02:04Z",
-  "url": "https://www.gov.uk/government/publications/desnz-spending-over-500-august-2024",
-  "source": "Energy Security & Net Zero"
- },
- {
-  "title": "Transparency data: DESNZ: spending over £500, June 2024",
-  "date": "2026-12-03T15:59:28Z",
-  "url": "https://www.gov.uk/government/publications/desnz-spending-over-500-june-2024",
-  "source": "Energy Security & Net Zero"
- },
- {
-  "title": "Transparency data: DESNZ: spending over £500, September 2024",
-  "date": "2026-12-03T15:58:30Z",
-  "url": "https://www.gov.uk/government/publications/desnz-spending-over-500-september-2024",
-  "source": "Energy Security & Net Zero"
- },
- {
-  "title": "Research: Ambient gamma radiation dose rates across the UK",
-  "date": "2026-12-03T14:34:40Z",
-  "url": "https://www.gov.uk/government/publications/ambient-gamma-radiation-dose-rates-across-the-uk",
-  "source": "Energy Security & Net Zero"
  }
 ]
