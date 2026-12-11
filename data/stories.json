@@ -1,5 +1,89 @@
 [
  {
+  "title": "Policy paper: 14th India - UK Economic and Financial Dialogue",
+  "date": "2026-12-11T17:15:00Z",
+  "url": "https://www.gov.uk/government/publications/14th-india-uk-economic-and-financial-dialogue",
+  "source": "HM Treasury"
+ },
+ {
+  "title": "Guidance: Import Control System 2: service availability and issues",
+  "date": "2026-12-11T16:40:38Z",
+  "url": "https://www.gov.uk/government/publications/import-control-system-2-service-availability-and-issues",
+  "source": "HMRC"
+ },
+ {
+  "title": "Economic Crime Supervision Handbook",
+  "date": "2026-12-11T16:01:32Z",
+  "url": "https://www.gov.uk/hmrc-internal-manuals/economic-crime-supervision-handbook",
+  "source": "HMRC"
+ },
+ {
+  "title": "Report a problem using the Customs Declaration Service",
+  "date": "2026-12-11T14:51:36Z",
+  "url": "https://www.gov.uk/guidance/report-a-problem-using-the-customs-declaration-service",
+  "source": "HMRC"
+ },
+ {
+  "title": "VAT Treatment of Taxi and Private Hire Vehicle Operators",
+  "date": "2026-12-11T13:09:08Z",
+  "url": "https://www.gov.uk/government/consultations/vat-treatment-of-taxi-and-private-hire-vehicle-operators",
+  "source": "HM Treasury"
+ },
+ {
+  "title": "Guidance: PAYE draft forms: specifications for substitute forms P60",
+  "date": "2026-12-11T11:20:43Z",
+  "url": "https://www.gov.uk/government/publications/paye-draft-forms-specifications-for-substitute-forms-p60",
+  "source": "HMRC"
+ },
+ {
+  "title": "International Manual",
+  "date": "2026-12-11T10:15:16Z",
+  "url": "https://www.gov.uk/hmrc-internal-manuals/international-manual",
+  "source": "HMRC"
+ },
+ {
+  "title": "Accredited official statistics: UK overseas trade in goods statistics: October 2026",
+  "date": "2026-12-11T09:30:04Z",
+  "url": "https://www.gov.uk/government/statistics/uk-overseas-trade-in-goods-statistics-october-2026",
+  "source": "HMRC"
+ },
+ {
+  "title": "UK overseas trade in goods statistics October 2026: import and export data",
+  "date": "2026-12-11T09:30:04Z",
+  "url": "https://www.gov.uk/government/statistical-data-sets/uk-overseas-trade-in-goods-statistics-october-2026-import-and-export-data",
+  "source": "HMRC"
+ },
+ {
+  "title": "Accredited official statistics: Annual Stamp Tax Statistics",
+  "date": "2026-12-11T09:30:04Z",
+  "url": "https://www.gov.uk/government/statistics/uk-stamp-tax-statistics",
+  "source": "HMRC"
+ },
+ {
+  "title": "HMRC email updates, videos and webinars for tax agents and advisers",
+  "date": "2026-12-11T09:13:31Z",
+  "url": "https://www.gov.uk/guidance/help-and-support-for-agents",
+  "source": "HMRC"
+ },
+ {
+  "title": "HMRC videos and webinars for Making Tax Digital for Income Tax",
+  "date": "2026-12-11T09:13:27Z",
+  "url": "https://www.gov.uk/guidance/help-and-support-for-making-tax-digital",
+  "source": "HMRC"
+ },
+ {
+  "title": "Receiving, storing and moving excise goods",
+  "date": "2026-12-11T09:07:35Z",
+  "url": "https://www.gov.uk/guidance/receiving-storing-and-moving-excise-goods",
+  "source": "HMRC"
+ },
+ {
+  "title": "Notice: Energy codes: Retail Energy Code final designation",
+  "date": "2026-12-11T09:00:07Z",
+  "url": "https://www.gov.uk/government/publications/energy-codes-retail-energy-code-final-designation",
+  "source": "Energy Security & Net Zero"
+ },
+ {
   "title": "Guidance: Taking part in the UK Emissions Trading Scheme markets",
   "date": "2026-12-10T17:15:00Z",
   "url": "https://www.gov.uk/government/publications/taking-part-in-the-uk-emissions-trading-scheme-markets",
@@ -72,18 +156,6 @@
   "source": "HM Treasury"
  },
  {
-  "title": "Guidance: Report Pillar 2 top-up taxes: service availability and issues",
-  "date": "2026-12-10T12:12:33Z",
-  "url": "https://www.gov.uk/government/publications/report-pillar-2-top-up-taxes-service-availability-and-issues",
-  "source": "HMRC"
- },
- {
-  "title": "HMRC email updates, videos and webinars for the Construction Industry Scheme",
-  "date": "2026-12-10T12:05:43Z",
-  "url": "https://www.gov.uk/guidance/help-and-support-for-the-construction-industry-scheme",
-  "source": "HMRC"
- },
- {
   "title": "Policy paper: Energy Resilience Strategy",
   "date": "2026-12-10T12:00:00Z",
   "url": "https://www.gov.uk/government/publications/energy-resilience-strategy",
@@ -102,24 +174,6 @@
   "source": "HM Treasury"
  },
  {
-  "title": "Promotional material: Help to prevent payroll errors and PAYE RTI disputed charges — GfC22",
-  "date": "2026-12-10T11:55:26Z",
-  "url": "https://www.gov.uk/government/publications/help-to-prevent-payroll-errors-and-paye-rti-disputed-charges-gfc22",
-  "source": "HMRC"
- },
- {
-  "title": "International Manual",
-  "date": "2026-12-10T11:29:44Z",
-  "url": "https://www.gov.uk/hmrc-internal-manuals/international-manual",
-  "source": "HMRC"
- },
- {
-  "title": "Research: Exploring customer perceptions of incentivising HMRC app use",
-  "date": "2026-12-10T11:00:03Z",
-  "url": "https://www.gov.uk/government/publications/exploring-customer-perceptions-of-incentivising-hmrc-app-use",
-  "source": "HMRC"
- },
- {
   "title": "Reformed funding models for digital delivery",
   "date": "2026-12-10T10:57:50Z",
   "url": "https://www.gov.uk/guidance/reformed-funding-models-for-digital-delivery",
@@ -132,52 +186,16 @@
   "source": "Energy Security & Net Zero"
  },
  {
-  "title": "Corporate report: Named tax avoidance schemes, promoters, enablers and suppliers",
-  "date": "2026-12-10T10:03:57Z",
-  "url": "https://www.gov.uk/government/publications/named-tax-avoidance-schemes-promoters-enablers-and-suppliers",
-  "source": "HMRC"
- },
- {
-  "title": "Research: HMRC Stakeholder Research 2026",
-  "date": "2026-12-10T10:00:00Z",
-  "url": "https://www.gov.uk/government/publications/hmrc-stakeholder-research-2026",
-  "source": "HMRC"
- },
- {
-  "title": "Research: Evaluation report – phase 4 trial of Microsoft Copilot",
-  "date": "2026-12-10T10:00:00Z",
-  "url": "https://www.gov.uk/government/publications/evaluation-report-phase-4-trial-of-microsoft-copilot",
-  "source": "HMRC"
- },
- {
-  "title": "VAT Civil Penalties",
-  "date": "2026-12-10T09:51:21Z",
-  "url": "https://www.gov.uk/hmrc-internal-manuals/vat-civil-penalties",
-  "source": "HMRC"
- },
- {
   "title": "Chancellor India deal to bring UK thousands of jobs and millions in investment",
   "date": "2026-12-10T09:37:00Z",
   "url": "https://www.gov.uk/government/news/chancellor-india-deal-to-bring-uk-thousands-of-jobs-and-millions-in-investment--2",
   "source": "HM Treasury"
  },
  {
-  "title": "Send an excise duty return as a tax representative",
-  "date": "2026-12-10T09:31:44Z",
-  "url": "https://www.gov.uk/guidance/send-an-excise-duty-return-as-a-tax-representative",
-  "source": "HMRC"
- },
- {
   "title": "Notice: Smart Secure Electricity Systems: proposed class exemptions from the requirement to hold a load control licence",
   "date": "2026-12-10T09:30:14Z",
   "url": "https://www.gov.uk/government/publications/smart-secure-electricity-systems-proposed-class-exemptions-from-the-requirement-to-hold-a-load-control-licence",
   "source": "Energy Security & Net Zero"
- },
- {
-  "title": "Corporate report: HMRC's engagement forums",
-  "date": "2026-12-10T09:30:11Z",
-  "url": "https://www.gov.uk/government/publications/hmrcs-engagement-forums",
-  "source": "HMRC"
  },
  {
   "title": "Notice: SSES notice of proposed class exemptions from the requirement to hold a load control licence: government response",
@@ -250,23 +268,5 @@
   "date": "2026-12-08T14:54:21Z",
   "url": "https://www.gov.uk/government/publications/authorised-use-eligible-goods-and-authorised-uses",
   "source": "HM Treasury"
- },
- {
-  "title": "Statutory guidance: Reference documents for The Customs (Reliefs from a Liability to Import Duty and Miscellaneous Amendments) (EU Exit) Regulations 2020",
-  "date": "2026-12-08T14:54:13Z",
-  "url": "https://www.gov.uk/government/publications/reference-documents-for-the-customs-reliefs-from-a-liability-to-import-duty-and-miscellaneous-amendments-eu-exit-regulations-2020",
-  "source": "HM Treasury"
- },
- {
-  "title": "Statutory guidance: Reference Documents for The Customs Tariff (Preferential Trade Arrangements) (EU Exit) Regulations 2020",
-  "date": "2026-12-08T14:54:01Z",
-  "url": "https://www.gov.uk/government/publications/reference-documents-for-the-customs-tariff-preferential-trade-arrangements-eu-exit-regulations-2020",
-  "source": "HM Treasury"
- },
- {
-  "title": "Accredited official statistics: Weekly road fuel prices",
-  "date": "2026-12-08T09:30:08Z",
-  "url": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices",
-  "source": "Energy Security & Net Zero"
  }
 ]
