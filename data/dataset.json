@@ -1589,8 +1589,8 @@
     "1990",
     "2025"
    ],
-   "source_release": "18-11-2026",
-   "next_release": "16 December 2026",
+   "source_release": "16-12-2026",
+   "next_release": "20 January 2027",
    "warnings": [],
    "values": {
     "1990": 39.8,
@@ -1632,12 +1632,12 @@
    },
    "partial": {
     "2026": {
-     "mean": 136.98,
-     "months": 10,
-     "last": "2026-10"
+     "mean": 137.227273,
+     "months": 11,
+     "last": "2026-11"
     }
    },
-   "last_updated": "2026-11-18"
+   "last_updated": "2026-12-16"
   },
   "cpi_electricity_gas": {
    "id": "cpi_electricity_gas",
@@ -1657,8 +1657,8 @@
     "1990",
     "2025"
    ],
-   "source_release": "18-11-2026",
-   "next_release": "16 December 2026",
+   "source_release": "16-12-2026",
+   "next_release": "20 January 2027",
    "warnings": [],
    "values": {
     "1990": 34.5,
@@ -1700,12 +1700,12 @@
    },
    "partial": {
     "2026": {
-     "mean": 177.74,
-     "months": 10,
-     "last": "2026-10"
+     "mean": 178.754545,
+     "months": 11,
+     "last": "2026-11"
     }
    },
-   "last_updated": "2026-11-18"
+   "last_updated": "2026-12-16"
   },
   "cpi_index": {
    "id": "cpi_index",
@@ -1725,8 +1725,8 @@
     "1990",
     "2025"
    ],
-   "source_release": "18-11-2026",
-   "next_release": "16 December 2026",
+   "source_release": "16-12-2026",
+   "next_release": "20 January 2027",
    "warnings": [],
    "values": {
     "1990": 55.9,
@@ -1768,12 +1768,12 @@
    },
    "partial": {
     "2026": {
-     "mean": 142.31,
-     "months": 10,
-     "last": "2026-10"
+     "mean": 142.509091,
+     "months": 11,
+     "last": "2026-11"
     }
    },
-   "last_updated": "2026-11-18"
+   "last_updated": "2026-12-16"
   },
   "cpi_motor_insurance": {
    "id": "cpi_motor_insurance",
@@ -1793,8 +1793,8 @@
     "2015",
     "2025"
    ],
-   "source_release": "18-11-2026",
-   "next_release": "16 December 2026",
+   "source_release": "16-12-2026",
+   "next_release": "20 January 2027",
    "warnings": [],
    "values": {
     "2015": 100.0,
@@ -1811,12 +1811,12 @@
    },
    "partial": {
     "2026": {
-     "mean": 186.05,
-     "months": 10,
-     "last": "2026-10"
+     "mean": 186.990909,
+     "months": 11,
+     "last": "2026-11"
     }
    },
-   "last_updated": "2026-11-18"
+   "last_updated": "2026-12-16"
   },
   "cpi_new_cars": {
    "id": "cpi_new_cars",
@@ -1836,8 +1836,8 @@
     "1996",
     "2025"
    ],
-   "source_release": "18-11-2026",
-   "next_release": "16 December 2026",
+   "source_release": "16-12-2026",
+   "next_release": "20 January 2027",
    "warnings": [],
    "values": {
     "1996": 86.7,
@@ -1873,12 +1873,12 @@
    },
    "partial": {
     "2026": {
-     "mean": 140.91,
-     "months": 10,
-     "last": "2026-10"
+     "mean": 140.963636,
+     "months": 11,
+     "last": "2026-11"
     }
    },
-   "last_updated": "2026-11-18"
+   "last_updated": "2026-12-16"
   },
   "cpi_rail_fares": {
    "id": "cpi_rail_fares",
@@ -1898,8 +1898,8 @@
     "1990",
     "2025"
    ],
-   "source_release": "18-11-2026",
-   "next_release": "16 December 2026",
+   "source_release": "16-12-2026",
+   "next_release": "20 January 2027",
    "warnings": [],
    "values": {
     "1990": 33.1,
@@ -1941,12 +1941,12 @@
    },
    "partial": {
     "2026": {
-     "mean": 145.86,
-     "months": 10,
-     "last": "2026-10"
+     "mean": 145.645455,
+     "months": 11,
+     "last": "2026-11"
     }
    },
-   "last_updated": "2026-11-18"
+   "last_updated": "2026-12-16"
   },
   "cpi_rate": {
    "id": "cpi_rate",
@@ -1966,8 +1966,8 @@
     "1990",
     "2025"
    ],
-   "source_release": "18-11-2026",
-   "next_release": "16 December 2026",
+   "source_release": "16-12-2026",
+   "next_release": "20 January 2027",
    "warnings": [],
    "values": {
     "1990": 7.0,
@@ -2009,12 +2009,12 @@
    },
    "partial": {
     "2026": {
-     "mean": 3.06,
-     "months": 10,
-     "last": "2026-10"
+     "mean": 3.109091,
+     "months": 11,
+     "last": "2026-11"
     }
    },
-   "last_updated": "2026-11-18"
+   "last_updated": "2026-12-16"
   },
   "cpih_index": {
    "id": "cpih_index",
@@ -2034,8 +2034,8 @@
     "1990",
     "2025"
    ],
-   "source_release": "18-11-2026",
-   "next_release": "16 December 2026",
+   "source_release": "16-12-2026",
+   "next_release": "20 January 2027",
    "warnings": [],
    "values": {
     "1990": 55.1,
@@ -2077,12 +2077,12 @@
    },
    "partial": {
     "2026": {
-     "mean": 142.11,
-     "months": 10,
-     "last": "2026-10"
+     "mean": 142.318182,
+     "months": 11,
+     "last": "2026-11"
     }
    },
-   "last_updated": "2026-11-18"
+   "last_updated": "2026-12-16"
   },
   "earnings_boe_composite": {
    "id": "earnings_boe_composite",
@@ -2814,16 +2814,16 @@
     "2022": 230580.333333,
     "2023": 232440.083333,
     "2024": 231829.166667,
-    "2025": 237397.333333
+    "2025": 237372.75
    },
    "partial": {
     "2026": {
-     "mean": 241452.555556,
-     "months": 9,
-     "last": "2026-09"
+     "mean": 241766.7,
+     "months": 10,
+     "last": "2026-10"
     }
    },
-   "last_updated": "2026-11-18"
+   "last_updated": "2026-12-16"
   },
   "house_price_east-of-england": {
    "id": "house_price_east-of-england",
@@ -2879,7 +2879,7 @@
     "2022": 335998.0,
     "2023": 333809.416667,
     "2024": 329196.25,
-    "2025": 333796.666667
+    "2025": 333748.416667
    },
    "partial": {
     "1992": {
@@ -2888,12 +2888,12 @@
      "last": "1992-12"
     },
     "2026": {
-     "mean": 336965.666667,
-     "months": 9,
-     "last": "2026-09"
+     "mean": 337249.2,
+     "months": 10,
+     "last": "2026-10"
     }
    },
-   "last_updated": "2026-11-18"
+   "last_updated": "2026-12-16"
   },
   "house_price_england": {
    "id": "house_price_england",
@@ -2952,16 +2952,16 @@
     "2022": 281827.666667,
     "2023": 282333.5,
     "2024": 282734.5,
-    "2025": 288809.5
+    "2025": 288791.166667
    },
    "partial": {
     "2026": {
-     "mean": 291836.222222,
-     "months": 9,
-     "last": "2026-09"
+     "mean": 292012.9,
+     "months": 10,
+     "last": "2026-10"
     }
    },
-   "last_updated": "2026-11-18"
+   "last_updated": "2026-12-16"
   },
   "house_price_london": {
    "id": "house_price_london",
@@ -3020,16 +3020,16 @@
     "2022": 565955.416667,
     "2023": 558023.75,
     "2024": 556103.583333,
-    "2025": 562430.333333
+    "2025": 562497.833333
    },
    "partial": {
     "2026": {
-     "mean": 550173.222222,
-     "months": 9,
-     "last": "2026-09"
+     "mean": 549059.0,
+     "months": 10,
+     "last": "2026-10"
     }
    },
-   "last_updated": "2026-11-18"
+   "last_updated": "2026-12-16"
   },
   "house_price_north-east": {
    "id": "house_price_north-east",
@@ -3085,7 +3085,7 @@
     "2022": 148133.916667,
     "2023": 149708.083333,
     "2024": 151900.416667,
-    "2025": 158440.083333
+    "2025": 158433.083333
    },
    "partial": {
     "1992": {
@@ -3094,12 +3094,12 @@
      "last": "1992-12"
     },
     "2026": {
-     "mean": 163616.444444,
-     "months": 9,
-     "last": "2026-09"
+     "mean": 163962.9,
+     "months": 10,
+     "last": "2026-10"
     }
    },
-   "last_updated": "2026-11-18"
+   "last_updated": "2026-12-16"
   },
   "house_price_north-west": {
    "id": "house_price_north-west",
@@ -3153,16 +3153,16 @@
     "2022": 195741.25,
     "2023": 198163.333333,
     "2024": 203146.666667,
-    "2025": 211832.583333
+    "2025": 211851.0
    },
    "partial": {
     "2026": {
-     "mean": 218098.0,
-     "months": 9,
-     "last": "2026-09"
+     "mean": 218582.4,
+     "months": 10,
+     "last": "2026-10"
     }
    },
-   "last_updated": "2026-11-18"
+   "last_updated": "2026-12-16"
   },
   "house_price_northern-ireland": {
    "id": "house_price_northern-ireland",
@@ -3225,12 +3225,12 @@
    },
    "partial": {
     "2026": {
-     "mean": 202467.333333,
-     "months": 9,
-     "last": "2026-09"
+     "mean": 202947.8,
+     "months": 10,
+     "last": "2026-10"
     }
    },
-   "last_updated": "2026-11-18"
+   "last_updated": "2026-12-16"
   },
   "house_price_scotland": {
    "id": "house_price_scotland",
@@ -3289,16 +3289,16 @@
     "2022": 177998.25,
     "2023": 177711.666667,
     "2024": 182007.916667,
-    "2025": 189283.333333
+    "2025": 189286.916667
    },
    "partial": {
     "2026": {
-     "mean": 193702.111111,
-     "months": 9,
-     "last": "2026-09"
+     "mean": 194505.5,
+     "months": 10,
+     "last": "2026-10"
     }
    },
-   "last_updated": "2026-11-18"
+   "last_updated": "2026-12-16"
   },
   "house_price_south-east": {
    "id": "house_price_south-east",
@@ -3354,7 +3354,7 @@
     "2022": 381020.25,
     "2023": 379221.5,
     "2024": 374675.25,
-    "2025": 379347.0
+    "2025": 379281.083333
    },
    "partial": {
     "1992": {
@@ -3363,12 +3363,12 @@
      "last": "1992-12"
     },
     "2026": {
-     "mean": 379004.333333,
-     "months": 9,
-     "last": "2026-09"
+     "mean": 379060.8,
+     "months": 10,
+     "last": "2026-10"
     }
    },
-   "last_updated": "2026-11-18"
+   "last_updated": "2026-12-16"
   },
   "house_price_south-west": {
    "id": "house_price_south-west",
@@ -3427,16 +3427,16 @@
     "2022": 303884.75,
     "2023": 303559.333333,
     "2024": 300062.083333,
-    "2025": 300333.916667
+    "2025": 300259.333333
    },
    "partial": {
     "2026": {
-     "mean": 302094.777778,
-     "months": 9,
-     "last": "2026-09"
+     "mean": 301680.2,
+     "months": 10,
+     "last": "2026-10"
     }
    },
-   "last_updated": "2026-11-18"
+   "last_updated": "2026-12-16"
   },
   "house_price_united-kingdom": {
    "id": "house_price_united-kingdom",
@@ -3495,16 +3495,16 @@
     "2022": 258236.166667,
     "2023": 258956.166667,
     "2024": 260532.25,
-    "2025": 267139.5
+    "2025": 267126.0
    },
    "partial": {
     "2026": {
-     "mean": 270894.222222,
-     "months": 9,
-     "last": "2026-09"
+     "mean": 271203.1,
+     "months": 10,
+     "last": "2026-10"
     }
    },
-   "last_updated": "2026-11-18"
+   "last_updated": "2026-12-16"
   },
   "house_price_wales": {
    "id": "house_price_wales",
@@ -3563,16 +3563,16 @@
     "2022": 200121.083333,
     "2023": 201222.5,
     "2024": 203050.666667,
-    "2025": 208695.833333
+    "2025": 208687.166667
    },
    "partial": {
     "2026": {
-     "mean": 213757.888889,
-     "months": 9,
-     "last": "2026-09"
+     "mean": 214272.5,
+     "months": 10,
+     "last": "2026-10"
     }
    },
-   "last_updated": "2026-11-18"
+   "last_updated": "2026-12-16"
   },
   "house_price_west-midlands": {
    "id": "house_price_west-midlands",
@@ -3626,16 +3626,16 @@
     "2022": 218740.75,
     "2023": 223234.75,
     "2024": 224352.666667,
-    "2025": 230917.416667
+    "2025": 230953.0
    },
    "partial": {
     "2026": {
-     "mean": 233927.666667,
-     "months": 9,
-     "last": "2026-09"
+     "mean": 234371.7,
+     "months": 10,
+     "last": "2026-10"
     }
    },
-   "last_updated": "2026-11-18"
+   "last_updated": "2026-12-16"
   },
   "house_price_yorkshire-and-the-humber": {
    "id": "house_price_yorkshire-and-the-humber",
@@ -3694,16 +3694,16 @@
     "2022": 191155.833333,
     "2023": 192742.5,
     "2024": 196802.416667,
-    "2025": 203054.25
+    "2025": 203057.25
    },
    "partial": {
     "2026": {
-     "mean": 208168.444444,
-     "months": 9,
-     "last": "2026-09"
+     "mean": 208531.3,
+     "months": 10,
+     "last": "2026-10"
     }
    },
-   "last_updated": "2026-11-18"
+   "last_updated": "2026-12-16"
   },
   "mortgage_2y_fixed_75ltv": {
    "id": "mortgage_2y_fixed_75ltv",
@@ -3881,8 +3881,8 @@
     "1990",
     "2024"
    ],
-   "source_release": "18-11-2026",
-   "next_release": "16 December 2026",
+   "source_release": "16-12-2026",
+   "next_release": "20 January 2027",
    "warnings": [],
    "values": {
     "1990": 1.03,
@@ -3948,8 +3948,8 @@
     "1990",
     "2024"
    ],
-   "source_release": "18-11-2026",
-   "next_release": "16 December 2026",
+   "source_release": "16-12-2026",
+   "next_release": "20 January 2027",
    "warnings": [],
    "values": {
     "1990": 1.14,
@@ -4015,8 +4015,8 @@
     "1990",
     "2024"
    ],
-   "source_release": "18-11-2026",
-   "next_release": "16 December 2026",
+   "source_release": "16-12-2026",
+   "next_release": "20 January 2027",
    "warnings": [],
    "values": {
     "1990": 3.4,
@@ -4082,8 +4082,8 @@
     "1990",
     "2024"
    ],
-   "source_release": "18-11-2026",
-   "next_release": "16 December 2026",
+   "source_release": "16-12-2026",
+   "next_release": "20 January 2027",
    "warnings": [],
    "values": {
     "1990": 0.5,
@@ -4149,8 +4149,8 @@
     "1990",
     "2012"
    ],
-   "source_release": "18-11-2026",
-   "next_release": "16 December 2026",
+   "source_release": "16-12-2026",
+   "next_release": "20 January 2027",
    "warnings": [],
    "values": {
     "1990": 0.619,
@@ -4204,8 +4204,8 @@
     "1990",
     "2024"
    ],
-   "source_release": "18-11-2026",
-   "next_release": "16 December 2026",
+   "source_release": "16-12-2026",
+   "next_release": "20 January 2027",
    "warnings": [],
    "values": {
     "1990": 0.59,
@@ -4271,8 +4271,8 @@
     "1990",
     "2024"
    ],
-   "source_release": "18-11-2026",
-   "next_release": "16 December 2026",
+   "source_release": "16-12-2026",
+   "next_release": "20 January 2027",
    "warnings": [],
    "values": {
     "1990": 3.295,
@@ -4338,8 +4338,8 @@
     "1990",
     "2024"
    ],
-   "source_release": "18-11-2026",
-   "next_release": "16 December 2026",
+   "source_release": "16-12-2026",
+   "next_release": "20 January 2027",
    "warnings": [],
    "values": {
     "1990": 2.17,
@@ -4405,8 +4405,8 @@
     "1990",
     "2024"
    ],
-   "source_release": "18-11-2026",
-   "next_release": "16 December 2026",
+   "source_release": "16-12-2026",
+   "next_release": "20 January 2027",
    "warnings": [],
    "values": {
     "1990": 1.3,
@@ -4472,8 +4472,8 @@
     "1990",
     "2024"
    ],
-   "source_release": "18-11-2026",
-   "next_release": "16 December 2026",
+   "source_release": "16-12-2026",
+   "next_release": "20 January 2027",
    "warnings": [],
    "values": {
     "1990": 0.41,
@@ -4539,8 +4539,8 @@
     "1990",
     "2021"
    ],
-   "source_release": "18-11-2026",
-   "next_release": "16 December 2026",
+   "source_release": "16-12-2026",
+   "next_release": "20 January 2027",
    "warnings": [],
    "values": {
     "1990": 1.05,
@@ -4603,8 +4603,8 @@
     "1990",
     "2024"
    ],
-   "source_release": "18-11-2026",
-   "next_release": "16 December 2026",
+   "source_release": "16-12-2026",
+   "next_release": "20 January 2027",
    "warnings": [],
    "values": {
     "1990": 0.305,
@@ -4670,8 +4670,8 @@
     "1990",
     "2024"
    ],
-   "source_release": "18-11-2026",
-   "next_release": "16 December 2026",
+   "source_release": "16-12-2026",
+   "next_release": "20 January 2027",
    "warnings": [],
    "values": {
     "1990": 0.42,
@@ -4737,8 +4737,8 @@
     "1990",
     "2023"
    ],
-   "source_release": "18-11-2026",
-   "next_release": "16 December 2026",
+   "source_release": "16-12-2026",
+   "next_release": "20 January 2027",
    "warnings": [],
    "values": {
     "1990": 3.83,
@@ -4803,8 +4803,8 @@
     "1993",
     "2024"
    ],
-   "source_release": "18-11-2026",
-   "next_release": "16 December 2026",
+   "source_release": "16-12-2026",
+   "next_release": "20 January 2027",
    "warnings": [],
    "values": {
     "1993": 0.49,
@@ -4882,8 +4882,8 @@
     "1994",
     "2024"
    ],
-   "source_release": "18-11-2026",
-   "next_release": "16 December 2026",
+   "source_release": "16-12-2026",
+   "next_release": "20 January 2027",
    "warnings": [],
    "values": {
     "1994": 0.47,
@@ -4945,8 +4945,8 @@
     "1990",
     "2024"
    ],
-   "source_release": "18-11-2026",
-   "next_release": "16 December 2026",
+   "source_release": "16-12-2026",
+   "next_release": "20 January 2027",
    "warnings": [],
    "values": {
     "1990": 0.615,
@@ -5012,8 +5012,8 @@
     "1990",
     "2024"
    ],
-   "source_release": "18-11-2026",
-   "next_release": "16 December 2026",
+   "source_release": "16-12-2026",
+   "next_release": "20 January 2027",
    "warnings": [],
    "values": {
     "1990": 1.24,
@@ -5079,8 +5079,8 @@
     "1990",
     "2024"
    ],
-   "source_release": "18-11-2026",
-   "next_release": "16 December 2026",
+   "source_release": "16-12-2026",
+   "next_release": "20 January 2027",
    "warnings": [],
    "values": {
     "1990": 1.44,
@@ -5591,8 +5591,8 @@
     "1990",
     "2025"
    ],
-   "source_release": "18-11-2026",
-   "next_release": "16 December 2026",
+   "source_release": "16-12-2026",
+   "next_release": "20 January 2027",
    "warnings": [],
    "values": {
     "1990": 126.1,
@@ -5634,12 +5634,12 @@
    },
    "partial": {
     "2026": {
-     "mean": 415.95,
-     "months": 10,
-     "last": "2026-10"
+     "mean": 416.663636,
+     "months": 11,
+     "last": "2026-11"
     }
    },
-   "last_updated": "2026-11-18"
+   "last_updated": "2026-12-16"
   },
   "tme": {
    "id": "tme",

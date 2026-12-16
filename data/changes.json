@@ -1,5 +1,161 @@
 [
  {
+  "id": "house_price_united-kingdom",
+  "date": "2026-12-16",
+  "added": [],
+  "revised": {
+   "2025": {
+    "from": 267139.5,
+    "to": 267126.0
+   }
+  },
+  "removed": []
+ },
+ {
+  "id": "house_price_england",
+  "date": "2026-12-16",
+  "added": [],
+  "revised": {
+   "2025": {
+    "from": 288809.5,
+    "to": 288791.166667
+   }
+  },
+  "removed": []
+ },
+ {
+  "id": "house_price_wales",
+  "date": "2026-12-16",
+  "added": [],
+  "revised": {
+   "2025": {
+    "from": 208695.833333,
+    "to": 208687.166667
+   }
+  },
+  "removed": []
+ },
+ {
+  "id": "house_price_scotland",
+  "date": "2026-12-16",
+  "added": [],
+  "revised": {
+   "2025": {
+    "from": 189283.333333,
+    "to": 189286.916667
+   }
+  },
+  "removed": []
+ },
+ {
+  "id": "house_price_north-east",
+  "date": "2026-12-16",
+  "added": [],
+  "revised": {
+   "2025": {
+    "from": 158440.083333,
+    "to": 158433.083333
+   }
+  },
+  "removed": []
+ },
+ {
+  "id": "house_price_north-west",
+  "date": "2026-12-16",
+  "added": [],
+  "revised": {
+   "2025": {
+    "from": 211832.583333,
+    "to": 211851.0
+   }
+  },
+  "removed": []
+ },
+ {
+  "id": "house_price_yorkshire-and-the-humber",
+  "date": "2026-12-16",
+  "added": [],
+  "revised": {
+   "2025": {
+    "from": 203054.25,
+    "to": 203057.25
+   }
+  },
+  "removed": []
+ },
+ {
+  "id": "house_price_east-midlands",
+  "date": "2026-12-16",
+  "added": [],
+  "revised": {
+   "2025": {
+    "from": 237397.333333,
+    "to": 237372.75
+   }
+  },
+  "removed": []
+ },
+ {
+  "id": "house_price_west-midlands",
+  "date": "2026-12-16",
+  "added": [],
+  "revised": {
+   "2025": {
+    "from": 230917.416667,
+    "to": 230953.0
+   }
+  },
+  "removed": []
+ },
+ {
+  "id": "house_price_east-of-england",
+  "date": "2026-12-16",
+  "added": [],
+  "revised": {
+   "2025": {
+    "from": 333796.666667,
+    "to": 333748.416667
+   }
+  },
+  "removed": []
+ },
+ {
+  "id": "house_price_london",
+  "date": "2026-12-16",
+  "added": [],
+  "revised": {
+   "2025": {
+    "from": 562430.333333,
+    "to": 562497.833333
+   }
+  },
+  "removed": []
+ },
+ {
+  "id": "house_price_south-east",
+  "date": "2026-12-16",
+  "added": [],
+  "revised": {
+   "2025": {
+    "from": 379347.0,
+    "to": 379281.083333
+   }
+  },
+  "removed": []
+ },
+ {
+  "id": "house_price_south-west",
+  "date": "2026-12-16",
+  "added": [],
+  "revised": {
+   "2025": {
+    "from": 300333.916667,
+    "to": 300259.333333
+   }
+  },
+  "removed": []
+ },
+ {
   "id": "bank_rate",
   "date": "2026-12-03",
   "added": [
