@@ -4,7 +4,7 @@
  "label": "Average annual gas bill, direct debit, GB (£/year)",
  "publisher": "Department for Energy Security and Net Zero",
  "source_url": "https://www.gov.uk/government/statistical-data-sets/annual-domestic-energy-price-statistics",
- "api_url": "https://assets.publishing.service.gov.uk/media/6a4245df3413112faed80dbd/table_231__1_.xlsx",
+ "api_url": "https://assets.publishing.service.gov.uk/media/6b22a9f8963d6bb841d0c96d/table_231.xlsx",
  "source_title": "QEP 2.3.1 2.3.1 (Historic)",
  "source_id": "QEP 2.3.1",
  "unit": "GBP/year",
@@ -16,7 +16,7 @@
   "2010",
   "2024"
  ],
- "source_release": "2026-07-30",
+ "source_release": "2026-12-17",
  "next_release": "",
  "warnings": [],
  "values": {

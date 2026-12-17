@@ -4,7 +4,7 @@
  "label": "Average annual electricity bill, direct debit, UK (£/year)",
  "publisher": "Department for Energy Security and Net Zero",
  "source_url": "https://www.gov.uk/government/statistical-data-sets/annual-domestic-energy-price-statistics",
- "api_url": "https://assets.publishing.service.gov.uk/media/6a4245907ac6fd9c6a94aae0/table_221__1_.xlsx",
+ "api_url": "https://assets.publishing.service.gov.uk/media/6b22a4d8151adcdc01d0c94a/table_221.xlsx",
  "source_title": "QEP 2.2.1 2.2.1 (Historic)",
  "source_id": "QEP 2.2.1",
  "unit": "GBP/year",
@@ -16,7 +16,7 @@
   "2010",
   "2024"
  ],
- "source_release": "2026-07-30",
+ "source_release": "2026-12-17",
  "next_release": "",
  "warnings": [],
  "values": {
