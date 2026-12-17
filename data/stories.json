@@ -1,5 +1,113 @@
 [
  {
+  "title": "Land compensation manual",
+  "date": "2026-12-17T18:36:20Z",
+  "url": "https://www.gov.uk/hmrc-internal-manuals/land-compensation-manual",
+  "source": "HMRC"
+ },
+ {
+  "title": "Policy paper: DEMAT: The Dematerialisation Market Action Taskforce",
+  "date": "2026-12-17T16:19:43Z",
+  "url": "https://www.gov.uk/government/publications/demat-the-dematerialisation-market-action-taskforce",
+  "source": "HM Treasury"
+ },
+ {
+  "title": "Policy paper: Changes to employee share schemes, including Company Share Option Plan and Enterprise Management Incentives",
+  "date": "2026-12-17T16:14:04Z",
+  "url": "https://www.gov.uk/government/publications/changes-to-employee-share-schemes-including-company-share-option-plan-and-enterprise-management-incentives",
+  "source": "HMRC"
+ },
+ {
+  "title": "Pay taxes, penalties or enquiry settlements",
+  "date": "2026-12-17T15:49:32Z",
+  "url": "https://www.gov.uk/guidance/pay-taxes-penalties-or-enquiry-settlements",
+  "source": "HMRC"
+ },
+ {
+  "title": "Policy paper: Finance Bill 2026-27: Public Bill Committee",
+  "date": "2026-12-17T15:47:52Z",
+  "url": "https://www.gov.uk/government/publications/finance-bill-2026-27-public-bill-committee",
+  "source": "HMRC"
+ },
+ {
+  "title": "Guidance: Internal temporary storage facilities (ITSFs) codes for Data Element 5/23 of the Customs Declaration Service",
+  "date": "2026-12-17T15:47:51Z",
+  "url": "https://www.gov.uk/government/publications/internal-temporary-storage-facilities-itsfs-codes-for-data-element-523-of-the-customs-declaration-service",
+  "source": "HMRC"
+ },
+ {
+  "title": "Tax Compliance Risk Management",
+  "date": "2026-12-17T15:41:09Z",
+  "url": "https://www.gov.uk/hmrc-internal-manuals/tax-compliance-risk-management",
+  "source": "HMRC"
+ },
+ {
+  "title": "Customs Declaration Service: service availability and issues",
+  "date": "2026-12-17T14:20:52Z",
+  "url": "https://www.gov.uk/guidance/customs-declaration-service-service-availability-and-issues",
+  "source": "HMRC"
+ },
+ {
+  "title": "Guidance: Illustrative CBAM rates and worked example for Carbon Border Adjustment Mechanism (CBAM)",
+  "date": "2026-12-17T14:15:02Z",
+  "url": "https://www.gov.uk/government/publications/illustrative-cbam-rates-and-worked-example-for-carbon-border-adjustment-mechanism-cbam",
+  "source": "HMRC"
+ },
+ {
+  "title": "Policy paper: Carbon border adjustment mechanism (CBAM): Policy summary",
+  "date": "2026-12-17T14:14:54Z",
+  "url": "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary",
+  "source": "HMRC"
+ },
+ {
+  "title": "Hotels and holiday accommodation (VAT Notice 709/3)",
+  "date": "2026-12-17T14:11:50Z",
+  "url": "https://www.gov.uk/guidance/hotels-holiday-accommodation-and-vat-notice-7093",
+  "source": "HMRC"
+ },
+ {
+  "title": "Importing ‘relevant’ nuclear materials into the UK: licensing requirements",
+  "date": "2026-12-17T14:00:46Z",
+  "url": "https://www.gov.uk/guidance/importing-relevant-nuclear-materials-from-the-eu-licensing-requirements",
+  "source": "Energy Security & Net Zero"
+ },
+ {
+  "title": "Oil and gas: offshore environmental legislation",
+  "date": "2026-12-17T13:56:50Z",
+  "url": "https://www.gov.uk/guidance/oil-and-gas-offshore-environmental-legislation",
+  "source": "Energy Security & Net Zero"
+ },
+ {
+  "title": "Online services for agents",
+  "date": "2026-12-17T13:55:13Z",
+  "url": "https://www.gov.uk/guidance/tax-agents-handbook/online-services-for-agents",
+  "source": "HMRC"
+ },
+ {
+  "title": "The Tax Agent's Handbook",
+  "date": "2026-12-17T13:55:13Z",
+  "url": "https://www.gov.uk/guidance/tax-agents-handbook",
+  "source": "HMRC"
+ },
+ {
+  "title": "Correspondence: Oil and gas: OPRED communications, 2026",
+  "date": "2026-12-17T13:46:41Z",
+  "url": "https://www.gov.uk/government/publications/oil-and-gas-opred-communications-2026",
+  "source": "Energy Security & Net Zero"
+ },
+ {
+  "title": "SharePoint Tax Manuals Test Site",
+  "date": "2026-12-17T13:23:12Z",
+  "url": "https://www.gov.uk/hmrc-internal-manuals/sharepoint-tax-manuals-test-site",
+  "source": "HMRC"
+ },
+ {
+  "title": "Proving originating status and claiming a reduced rate of Customs Duty for trade between the UK and EU",
+  "date": "2026-12-17T13:18:36Z",
+  "url": "https://www.gov.uk/guidance/proving-originating-status-and-claiming-a-reduced-rate-of-customs-duty-for-trade-between-the-uk-and-eu",
+  "source": "HMRC"
+ },
+ {
   "title": "Oil and gas: EEMS database",
   "date": "2026-12-17T12:32:49Z",
   "url": "https://www.gov.uk/guidance/oil-and-gas-eems-database",
@@ -46,12 +154,6 @@
   "date": "2026-12-17T11:22:20Z",
   "url": "https://www.gov.uk/government/statistics/energy-trends-and-prices-statistical-release-17-december-2026",
   "source": "Energy Security & Net Zero"
- },
- {
-  "title": "SharePoint Tax Manuals Test Site",
-  "date": "2026-12-17T11:00:23Z",
-  "url": "https://www.gov.uk/hmrc-internal-manuals/sharepoint-tax-manuals-test-site",
-  "source": "HMRC"
  },
  {
   "title": "Threaded rods (Tariff notice 13)",
@@ -144,105 +246,9 @@
   "source": "HMRC"
  },
  {
-  "title": "Accredited official statistics: Energy Trends: UK renewables",
-  "date": "2026-12-17T09:30:09Z",
-  "url": "https://www.gov.uk/government/statistics/energy-trends-section-6-renewables",
-  "source": "Energy Security & Net Zero"
- },
- {
   "title": "Accredited official statistics: UK regional trade in goods statistics, third quarter, July to September 2026",
   "date": "2026-12-17T09:30:08Z",
   "url": "https://www.gov.uk/government/statistics/uk-regional-trade-in-goods-statistics-third-quarter-july-to-september-2026",
-  "source": "HMRC"
- },
- {
-  "title": "UK regional trade in goods statistics, third quarter, July to September 2026: accompanying tables",
-  "date": "2026-12-17T09:30:08Z",
-  "url": "https://www.gov.uk/government/statistical-data-sets/uk-regional-trade-in-goods-statistics-third-quarter-july-to-september-2026-accompanying-tables",
-  "source": "HMRC"
- },
- {
-  "title": "Accredited official statistics: Background quality report: statistics on trusts in the UK",
-  "date": "2026-12-17T09:30:07Z",
-  "url": "https://www.gov.uk/government/statistics/quality-report-trusts",
-  "source": "HMRC"
- },
- {
-  "title": "Guidance: List of special feature articles by subject published in Energy Trends",
-  "date": "2026-12-17T09:30:06Z",
-  "url": "https://www.gov.uk/government/publications/list-of-special-feature-articles-by-subject-published-in-energy-trends",
-  "source": "Energy Security & Net Zero"
- },
- {
-  "title": "Guidance: Quarterly total energy data revisions",
-  "date": "2026-12-17T09:30:06Z",
-  "url": "https://www.gov.uk/government/publications/quarterly-total-energy-data-revisions",
-  "source": "Energy Security & Net Zero"
- },
- {
-  "title": "Accredited official statistics: Statistics on trusts in the UK",
-  "date": "2026-12-17T09:30:03Z",
-  "url": "https://www.gov.uk/government/statistics/trust-statistics",
-  "source": "HMRC"
- },
- {
-  "title": "Guidance: About compliance checks: CC/FS1a",
-  "date": "2026-12-17T00:15:01Z",
-  "url": "https://www.gov.uk/government/publications/general-information-about-compliance-checks-ccfs1a",
-  "source": "HMRC"
- },
- {
-  "title": "Commodity-specific requirements",
-  "date": "2026-12-16T16:38:28Z",
-  "url": "https://www.gov.uk/guidance/international-events/commodity-specific-requirements",
-  "source": "HMRC"
- },
- {
-  "title": "International events",
-  "date": "2026-12-16T16:38:28Z",
-  "url": "https://www.gov.uk/guidance/international-events",
-  "source": "HMRC"
- },
- {
-  "title": "Corporate report: HMRC monitoring information — Loan Charge",
-  "date": "2026-12-16T16:30:01Z",
-  "url": "https://www.gov.uk/government/publications/hmrc-monitoring-information-loan-charge",
-  "source": "HMRC"
- },
- {
-  "title": "HMRC email updates, videos and webinars about creative industries reliefs and expenditure credits",
-  "date": "2026-12-16T16:02:41Z",
-  "url": "https://www.gov.uk/guidance/hmrc-email-updates-videos-and-webinars-about-creative-industries-reliefs-and-expenditure-credits",
-  "source": "HMRC"
- },
- {
-  "title": "Guidance: Payroll Giving agencies approved by HMRC",
-  "date": "2026-12-16T15:58:03Z",
-  "url": "https://www.gov.uk/government/publications/payroll-giving-approved-agencies",
-  "source": "HMRC"
- },
- {
-  "title": "HMRC email updates, videos and webinars for off-payroll working",
-  "date": "2026-12-16T15:49:37Z",
-  "url": "https://www.gov.uk/guidance/help-and-support-for-off-payroll-working",
-  "source": "HMRC"
- },
- {
-  "title": "HMRC email updates, videos and webinars for VAT",
-  "date": "2026-12-16T15:36:22Z",
-  "url": "https://www.gov.uk/guidance/hmrc-email-updates-videos-and-webinars-for-vat",
-  "source": "HMRC"
- },
- {
-  "title": "Accredited official statistics: HMRC tax receipts and National Insurance contributions for the UK",
-  "date": "2026-12-16T15:24:52Z",
-  "url": "https://www.gov.uk/government/statistics/announcements/hmrc-tax-receipts-and-national-insurance-contributions-for-the-uk--164",
-  "source": "HMRC"
- },
- {
-  "title": "Guidance: Child Trust Fund providers guidance",
-  "date": "2026-12-16T15:24:14Z",
-  "url": "https://www.gov.uk/government/publications/child-trust-fund-guidance-notes-for-providers",
   "source": "HMRC"
  },
  {
@@ -261,12 +267,6 @@
   "title": "Official Statistics: Forecasts for the UK economy: December 2026",
   "date": "2026-12-16T10:00:06Z",
   "url": "https://www.gov.uk/government/statistics/forecasts-for-the-uk-economy-december-2026",
-  "source": "HM Treasury"
- },
- {
-  "title": "Transparency data: HM Treasury: special advisers’ gifts, hospitality and meetings, July to September 2026",
-  "date": "2026-12-15T17:01:17Z",
-  "url": "https://www.gov.uk/government/publications/hm-treasury-special-advisers-gifts-hospitality-and-meetings-july-to-september-2026",
   "source": "HM Treasury"
  }
 ]
