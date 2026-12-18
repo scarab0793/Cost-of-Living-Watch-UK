@@ -1,5 +1,47 @@
 [
  {
+  "title": "Guidance: Detailed tax guidance for charities",
+  "date": "2026-12-18T16:13:09Z",
+  "url": "https://www.gov.uk/government/publications/charities-detailed-guidance-notes",
+  "source": "HMRC"
+ },
+ {
+  "title": "Guidance: Report Pillar 2 top-up taxes: service availability and issues",
+  "date": "2026-12-18T15:37:14Z",
+  "url": "https://www.gov.uk/government/publications/report-pillar-2-top-up-taxes-service-availability-and-issues",
+  "source": "HMRC"
+ },
+ {
+  "title": "Economic Crime Supervision Handbook",
+  "date": "2026-12-18T14:22:44Z",
+  "url": "https://www.gov.uk/hmrc-internal-manuals/economic-crime-supervision-handbook",
+  "source": "HMRC"
+ },
+ {
+  "title": "Guidance: Women in Finance Charter",
+  "date": "2026-12-18T14:19:04Z",
+  "url": "https://www.gov.uk/government/publications/women-in-finance-charter",
+  "source": "HM Treasury"
+ },
+ {
+  "title": "Guidance: GloBE Information Return Filing and Exchange: Transitional approach",
+  "date": "2026-12-18T14:03:48Z",
+  "url": "https://www.gov.uk/government/publications/global-information-return-filing-and-exchange-transitional-approach",
+  "source": "HMRC"
+ },
+ {
+  "title": "How to report Pillar 2 Top-up Taxes",
+  "date": "2026-12-18T14:02:21Z",
+  "url": "https://www.gov.uk/guidance/how-to-report-pillar-2-top-up-taxes",
+  "source": "HMRC"
+ },
+ {
+  "title": "Energy reforms to restore public control to bring down bills",
+  "date": "2026-12-18T14:00:41Z",
+  "url": "https://www.gov.uk/government/news/energy-reforms-to-restore-public-control-to-bring-down-bills",
+  "source": "Energy Security & Net Zero"
+ },
+ {
   "title": "Alcoholic Ingredients Relief (Excise Notice 41)",
   "date": "2026-12-18T12:31:45Z",
   "url": "https://www.gov.uk/guidance/alcoholic-ingredients-relief-excise-notice-41",
@@ -42,15 +84,15 @@
   "source": "HM Treasury"
  },
  {
-  "title": "Help to manage a trust",
-  "date": "2026-12-18T10:10:04Z",
-  "url": "https://www.gov.uk/guidance/help-to-manage-a-trust",
-  "source": "HMRC"
- },
- {
   "title": "Sign in to manage a trust",
   "date": "2026-12-18T10:10:01Z",
   "url": "https://www.gov.uk/guidance/sign-in-to-manage-a-trust",
+  "source": "HMRC"
+ },
+ {
+  "title": "Help to manage a trust",
+  "date": "2026-12-18T10:10:00Z",
+  "url": "https://www.gov.uk/guidance/help-to-manage-a-trust",
   "source": "HMRC"
  },
  {
@@ -156,40 +198,10 @@
   "source": "HMRC"
  },
  {
-  "title": "Guidance: Approved payers in the middleman scheme",
-  "date": "2026-12-18T08:52:05Z",
-  "url": "https://www.gov.uk/government/publications/foreign-entertainers-list-of-approved-payers-in-the-middleman-scheme",
-  "source": "HMRC"
- },
- {
-  "title": "Civil evasion penalties for Customs, Excise and VAT",
-  "date": "2026-12-18T08:42:51Z",
-  "url": "https://www.gov.uk/hmrc-internal-manuals/civil-evasion-penalties-for-customs-excise-and-vat",
-  "source": "HMRC"
- },
- {
-  "title": "Land compensation manual",
-  "date": "2026-12-17T18:36:20Z",
-  "url": "https://www.gov.uk/hmrc-internal-manuals/land-compensation-manual",
-  "source": "HMRC"
- },
- {
   "title": "Policy paper: DEMAT: The Dematerialisation Market Action Taskforce",
   "date": "2026-12-17T16:19:43Z",
   "url": "https://www.gov.uk/government/publications/demat-the-dematerialisation-market-action-taskforce",
   "source": "HM Treasury"
- },
- {
-  "title": "Policy paper: Changes to employee share schemes, including Company Share Option Plan and Enterprise Management Incentives",
-  "date": "2026-12-17T16:14:04Z",
-  "url": "https://www.gov.uk/government/publications/changes-to-employee-share-schemes-including-company-share-option-plan-and-enterprise-management-incentives",
-  "source": "HMRC"
- },
- {
-  "title": "Pay taxes, penalties or enquiry settlements",
-  "date": "2026-12-17T15:49:32Z",
-  "url": "https://www.gov.uk/guidance/pay-taxes-penalties-or-enquiry-settlements",
-  "source": "HMRC"
  },
  {
   "title": "Importing ‘relevant’ nuclear materials into the UK: licensing requirements",
@@ -255,18 +267,6 @@
   "title": "Quarterly domestic energy switching statistics",
   "date": "2026-12-17T09:30:17Z",
   "url": "https://www.gov.uk/government/statistical-data-sets/quarterly-domestic-energy-switching-statistics",
-  "source": "Energy Security & Net Zero"
- },
- {
-  "title": "Prices of fuels purchased by major power producers",
-  "date": "2026-12-17T09:30:17Z",
-  "url": "https://www.gov.uk/government/statistical-data-sets/prices-of-fuels-purchased-by-major-power-producers",
-  "source": "Energy Security & Net Zero"
- },
- {
-  "title": "Industrial energy price indices",
-  "date": "2026-12-17T09:30:17Z",
-  "url": "https://www.gov.uk/government/statistical-data-sets/industrial-energy-price-indices",
   "source": "Energy Security & Net Zero"
  }
 ]
