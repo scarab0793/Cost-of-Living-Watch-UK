@@ -1,5 +1,119 @@
 [
  {
+  "title": "HMRC videos and webinars for Making Tax Digital for Income Tax",
+  "date": "2026-12-21T13:50:52Z",
+  "url": "https://www.gov.uk/guidance/help-and-support-for-making-tax-digital",
+  "source": "HMRC"
+ },
+ {
+  "title": "Guidance: Correspondence Privacy Notice",
+  "date": "2026-12-21T12:25:59Z",
+  "url": "https://www.gov.uk/government/publications/correspondence-privacy-notice",
+  "source": "HM Treasury"
+ },
+ {
+  "title": "Guidance: Freedom of Information Act and Environmental Information Regulations Requests Privacy Notice",
+  "date": "2026-12-21T12:25:51Z",
+  "url": "https://www.gov.uk/government/publications/freedom-of-information-act-and-environmental-information-regulations-requests-privacy-notice",
+  "source": "HM Treasury"
+ },
+ {
+  "title": "HMRC email updates, videos and webinars for tax agents and advisers",
+  "date": "2026-12-21T12:03:44Z",
+  "url": "https://www.gov.uk/guidance/help-and-support-for-agents",
+  "source": "HMRC"
+ },
+ {
+  "title": "Data Element 2/3: Document and Other Reference Codes: Licence Types — Imports and Exports of the Customs Declaration Service (CDS)",
+  "date": "2026-12-21T10:51:50Z",
+  "url": "https://www.gov.uk/guidance/data-element-23-document-and-other-reference-codes-licence-types-imports-and-exports-of-the-customs-declaration-service-cds",
+  "source": "HMRC"
+ },
+ {
+  "title": "Annex 3 — draft legislation",
+  "date": "2026-12-21T10:48:43Z",
+  "url": "https://www.gov.uk/guidance/draft-guidance-and-legislation-to-aid-preparation-for-reporting-benefits-in-kind-in-real-time/annex-3-draft-legislation",
+  "source": "HMRC"
+ },
+ {
+  "title": "Mandatory payrolling of benefits in kind and expenses — interim guidance and legislation",
+  "date": "2026-12-21T10:48:43Z",
+  "url": "https://www.gov.uk/guidance/draft-guidance-and-legislation-to-aid-preparation-for-reporting-benefits-in-kind-in-real-time",
+  "source": "HMRC"
+ },
+ {
+  "title": "How to claim a repayment of import duty and VAT if you've overpaid",
+  "date": "2026-12-21T10:28:44Z",
+  "url": "https://www.gov.uk/guidance/how-to-claim-a-repayment-of-import-duty-and-vat-if-youve-overpaid",
+  "source": "HMRC"
+ },
+ {
+  "title": "Guidance: Data Element 2/3: Documents and Other Reference Codes (Union) of the Customs Declaration Service (CDS)",
+  "date": "2026-12-21T10:27:14Z",
+  "url": "https://www.gov.uk/government/publications/data-element-23-documents-and-other-reference-codes-union-of-the-customs-declaration-service-cds",
+  "source": "HMRC"
+ },
+ {
+  "title": "Machine Games Duty — changing who is liable for the duty",
+  "date": "2026-12-21T10:25:01Z",
+  "url": "https://www.gov.uk/government/consultations/machine-games-duty-changing-who-is-liable-for-the-duty",
+  "source": "HMRC"
+ },
+ {
+  "title": "Bloomberg, LSEG and Tradeweb to support trading in UK digital instrument",
+  "date": "2026-12-21T10:01:00Z",
+  "url": "https://www.gov.uk/government/news/bloomberg-lseg-and-tradeweb-to-support-trading-in-uk-digital-instrument",
+  "source": "HM Treasury"
+ },
+ {
+  "title": "Guidance: Find out who has been granted a utility direction",
+  "date": "2026-12-21T10:00:54Z",
+  "url": "https://www.gov.uk/government/publications/find-out-who-has-been-granted-a-utility-direction",
+  "source": "HMRC"
+ },
+ {
+  "title": "Correspondence: Recommendations for the Prudential Regulation Committee: 2026 response",
+  "date": "2026-12-21T10:00:00Z",
+  "url": "https://www.gov.uk/government/publications/recommendations-for-the-prudential-regulation-committee-2026-response",
+  "source": "HM Treasury"
+ },
+ {
+  "title": "Claim tax relief for your job expenses by post",
+  "date": "2026-12-21T09:52:42Z",
+  "url": "https://www.gov.uk/guidance/send-an-income-tax-relief-claim-for-job-expenses-by-post-or-phone",
+  "source": "HMRC"
+ },
+ {
+  "title": "Transparency data: HMRC: workforce management information, November 2026",
+  "date": "2026-12-21T09:30:04Z",
+  "url": "https://www.gov.uk/government/publications/hmrc-workforce-management-information-november-2026",
+  "source": "HMRC"
+ },
+ {
+  "title": "Enabling interoperable electric vehicle (EV) smart charging and vehicle-to-grid (V2G) technology",
+  "date": "2026-12-21T09:30:00Z",
+  "url": "https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology",
+  "source": "Energy Security & Net Zero"
+ },
+ {
+  "title": "Customs CDS Volume 3 Tariff, Step-by-Step Guide",
+  "date": "2026-12-21T09:26:18Z",
+  "url": "https://www.gov.uk/hmrc-internal-manuals/customs-cds-volume-3-tariff-step-by-step-guide",
+  "source": "HMRC"
+ },
+ {
+  "title": "Guidance: Childcare service: service availability and issues",
+  "date": "2026-12-21T09:02:52Z",
+  "url": "https://www.gov.uk/government/publications/tax-free-childcare-service-service-availability-and-issues",
+  "source": "HMRC"
+ },
+ {
+  "title": "Guidance: Pension schemes newsletter 188 — December 2026",
+  "date": "2026-12-21T09:00:07Z",
+  "url": "https://www.gov.uk/government/publications/pension-schemes-newsletter-188-december-2026",
+  "source": "HMRC"
+ },
+ {
   "title": "Guidance: Detailed tax guidance for charities",
   "date": "2026-12-18T16:13:09Z",
   "url": "https://www.gov.uk/government/publications/charities-detailed-guidance-notes",
@@ -54,16 +168,10 @@
   "source": "Energy Security & Net Zero"
  },
  {
-  "title": "Guidance: Carbon Border Adjustment Mechanism (CBAM): technical guidance for monitoring, verifying and reporting emissions",
-  "date": "2026-12-18T11:16:14Z",
-  "url": "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-technical-guidance-for-monitoring-verifying-and-reporting-emissions",
-  "source": "HMRC"
- },
- {
   "title": "Regulation: Carbon Border Adjustment Mechanism: force of law notices and reference document",
   "date": "2026-12-18T11:08:35Z",
   "url": "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-force-of-law-notice-and-reference-document",
-  "source": "HMRC"
+  "source": "HM Treasury"
  },
  {
   "title": "Guidance: Carbon Capture, Usage, and Storage decommissioning fund guidance",
@@ -72,28 +180,10 @@
   "source": "Energy Security & Net Zero"
  },
  {
-  "title": "Trust Registration Service Manual",
-  "date": "2026-12-18T10:24:36Z",
-  "url": "https://www.gov.uk/hmrc-internal-manuals/trust-registration-service-manual",
-  "source": "HMRC"
- },
- {
   "title": "Correspondence: DAO 10/26 Accounts Directions 2026-27",
   "date": "2026-12-18T10:10:46Z",
   "url": "https://www.gov.uk/government/publications/dao-1026-accounts-directions-2026-27",
   "source": "HM Treasury"
- },
- {
-  "title": "Sign in to manage a trust",
-  "date": "2026-12-18T10:10:01Z",
-  "url": "https://www.gov.uk/guidance/sign-in-to-manage-a-trust",
-  "source": "HMRC"
- },
- {
-  "title": "Help to manage a trust",
-  "date": "2026-12-18T10:10:00Z",
-  "url": "https://www.gov.uk/guidance/help-to-manage-a-trust",
-  "source": "HMRC"
  },
  {
   "title": "Accredited official statistics: Road fuel prices: 20 December 2027",
@@ -120,22 +210,10 @@
   "source": "Energy Security & Net Zero"
  },
  {
-  "title": "Corporate report: HMRC's response to the Information Commission report",
-  "date": "2026-12-18T10:05:22Z",
-  "url": "https://www.gov.uk/government/publications/hmrcs-response-to-the-information-commission-report",
-  "source": "HMRC"
- },
- {
   "title": "Guidance: Government Financial Reporting Manual: 2026-27",
   "date": "2026-12-18T10:03:11Z",
   "url": "https://www.gov.uk/government/publications/government-financial-reporting-manual-2026-27",
   "source": "HM Treasury"
- },
- {
-  "title": "COTAX Manual",
-  "date": "2026-12-18T10:00:28Z",
-  "url": "https://www.gov.uk/hmrc-internal-manuals/cotax-manual",
-  "source": "HMRC"
  },
  {
   "title": "Guidance: Government Financial Reporting Manual: 2027-28",
@@ -147,7 +225,7 @@
   "title": "Transparency data: Trade Specialised Committee on Administrative Co-operation in VAT and Recovery of Taxes and Duties",
   "date": "2026-12-18T10:00:10Z",
   "url": "https://www.gov.uk/government/publications/trade-specialised-committee-on-administrative-co-operation-in-vat-and-recovery-of-taxes-and-duties-third-meeting",
-  "source": "HMRC"
+  "source": "HM Treasury"
  },
  {
   "title": "Smart Secure Electricity Systems (SSES) Programme: first phase energy smart appliances regulations",
@@ -156,46 +234,10 @@
   "source": "Energy Security & Net Zero"
  },
  {
-  "title": "Policy paper: Inheritance Tax: preventing unintended deductions for liabilities in trust arrangements",
-  "date": "2026-12-18T09:43:34Z",
-  "url": "https://www.gov.uk/government/publications/inheritance-tax-preventing-unintended-deductions-for-liabilities-in-trust-arrangements",
-  "source": "HMRC"
- },
- {
-  "title": "Capital Gains Manual",
-  "date": "2026-12-18T09:37:58Z",
-  "url": "https://www.gov.uk/hmrc-internal-manuals/capital-gains-manual",
-  "source": "HMRC"
- },
- {
-  "title": "Guidance: Payroll technical specifications: National Insurance",
-  "date": "2026-12-18T09:30:01Z",
-  "url": "https://www.gov.uk/government/publications/payroll-technical-specifications-national-insurance",
-  "source": "HMRC"
- },
- {
-  "title": "Independent report: Administrative Burdens Advisory Board annual report 2026",
-  "date": "2026-12-18T09:30:01Z",
-  "url": "https://www.gov.uk/government/publications/administrative-burdens-advisory-board-annual-report-2026",
-  "source": "HMRC"
- },
- {
   "title": "Transparency data: HMT workforce management information: November 2026",
   "date": "2026-12-18T09:28:05Z",
   "url": "https://www.gov.uk/government/publications/hmt-workforce-management-information-november-2026",
   "source": "HM Treasury"
- },
- {
-  "title": "Guidance: Data Element 2/3: Documents and Other Reference Codes (Union) of the Customs Declaration Service (CDS)",
-  "date": "2026-12-18T09:06:10Z",
-  "url": "https://www.gov.uk/government/publications/data-element-23-documents-and-other-reference-codes-union-of-the-customs-declaration-service-cds",
-  "source": "HMRC"
- },
- {
-  "title": "Guidance: Digitalisation of ISA reporting: newsletter 1",
-  "date": "2026-12-18T09:00:07Z",
-  "url": "https://www.gov.uk/government/publications/digitalisation-of-isa-reporting-newsletter-1",
-  "source": "HMRC"
  },
  {
   "title": "Policy paper: DEMAT: The Dematerialisation Market Action Taskforce",
@@ -225,48 +267,6 @@
   "title": "Oil and gas: EEMS database",
   "date": "2026-12-17T12:32:49Z",
   "url": "https://www.gov.uk/guidance/oil-and-gas-eems-database",
-  "source": "Energy Security & Net Zero"
- },
- {
-  "title": "Policy paper: Future market arrangements for gas supply and power generation",
-  "date": "2026-12-17T12:21:31Z",
-  "url": "https://www.gov.uk/government/publications/future-market-arrangements-for-gas-supply-and-power-generation",
-  "source": "Energy Security & Net Zero"
- },
- {
-  "title": "Correspondence: Open letters between HM Treasury and Bank of England, December 2026",
-  "date": "2026-12-17T12:13:39Z",
-  "url": "https://www.gov.uk/government/publications/open-letters-between-hm-treasury-and-bank-of-england-december-2026",
-  "source": "HM Treasury"
- },
- {
-  "title": "Accredited official statistics: Energy Trends: UK total energy",
-  "date": "2026-12-17T11:22:31Z",
-  "url": "https://www.gov.uk/government/statistics/total-energy-section-1-energy-trends",
-  "source": "Energy Security & Net Zero"
- },
- {
-  "title": "Accredited official statistics: Energy Trends and Prices statistical release: 17 December 2026",
-  "date": "2026-12-17T11:22:20Z",
-  "url": "https://www.gov.uk/government/statistics/energy-trends-and-prices-statistical-release-17-december-2026",
-  "source": "Energy Security & Net Zero"
- },
- {
-  "title": "Domestic energy price indices",
-  "date": "2026-12-17T09:30:17Z",
-  "url": "https://www.gov.uk/government/statistical-data-sets/monthly-domestic-energy-price-statistics",
-  "source": "Energy Security & Net Zero"
- },
- {
-  "title": "Annual domestic energy bills",
-  "date": "2026-12-17T09:30:17Z",
-  "url": "https://www.gov.uk/government/statistical-data-sets/annual-domestic-energy-price-statistics",
-  "source": "Energy Security & Net Zero"
- },
- {
-  "title": "Quarterly domestic energy switching statistics",
-  "date": "2026-12-17T09:30:17Z",
-  "url": "https://www.gov.uk/government/statistical-data-sets/quarterly-domestic-energy-switching-statistics",
   "source": "Energy Security & Net Zero"
  }
 ]
