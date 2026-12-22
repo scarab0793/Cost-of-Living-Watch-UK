@@ -1,5 +1,65 @@
 [
  {
+  "title": "Notice: UK ETS allocation table for operators of installations",
+  "date": "2026-12-22T17:15:00Z",
+  "url": "https://www.gov.uk/government/publications/uk-ets-allocation-table-for-operators-of-installations",
+  "source": "Energy Security & Net Zero"
+ },
+ {
+  "title": "Guidance: UK ETS: Activity level report template",
+  "date": "2026-12-22T17:15:00Z",
+  "url": "https://www.gov.uk/government/publications/uk-ets-activity-level-report-template",
+  "source": "Energy Security & Net Zero"
+ },
+ {
+  "title": "Guidance: Participating in the UK Emissions Trading Scheme (UK ETS)",
+  "date": "2026-12-22T17:15:00Z",
+  "url": "https://www.gov.uk/government/publications/participating-in-the-uk-ets",
+  "source": "Energy Security & Net Zero"
+ },
+ {
+  "title": "Energy leads government’s drive to reindustrialise Britain",
+  "date": "2026-12-22T16:23:59Z",
+  "url": "https://www.gov.uk/government/news/energy-leads-governments-drive-to-reindustrialise-britain",
+  "source": "Energy Security & Net Zero"
+ },
+ {
+  "title": "Decision: Fosse Green Energy: development consent order, Planning Act 2008",
+  "date": "2026-12-22T16:18:57Z",
+  "url": "https://www.gov.uk/government/publications/fosse-green-energy-development-consent-order-planning-act-2008",
+  "source": "Energy Security & Net Zero"
+ },
+ {
+  "title": "International Manual",
+  "date": "2026-12-22T15:45:28Z",
+  "url": "https://www.gov.uk/hmrc-internal-manuals/international-manual",
+  "source": "HMRC"
+ },
+ {
+  "title": "Self Assessment Manual",
+  "date": "2026-12-22T15:21:27Z",
+  "url": "https://www.gov.uk/hmrc-internal-manuals/self-assessment-manual",
+  "source": "HMRC"
+ },
+ {
+  "title": "Corporate report: UK nuclear safeguards support programme: report on activities and progress 2024 to 2026",
+  "date": "2026-12-22T15:12:13Z",
+  "url": "https://www.gov.uk/government/publications/uk-nuclear-safeguards-support-programme-report-on-activities-and-progress-2024-to-2026",
+  "source": "Energy Security & Net Zero"
+ },
+ {
+  "title": "Appeal a Self Assessment penalty for late filing or late payment",
+  "date": "2026-12-22T14:46:06Z",
+  "url": "https://www.gov.uk/guidance/check-when-to-appeal-a-self-assessment-penalty-for-late-filing-or-late-payment",
+  "source": "HMRC"
+ },
+ {
+  "title": "Corporate report: HM Treasury Accounting Officer System Statement 2026",
+  "date": "2026-12-22T14:34:45Z",
+  "url": "https://www.gov.uk/government/publications/hm-treasury-accounting-officer-system-statement-2026",
+  "source": "HM Treasury"
+ },
+ {
   "title": "Choose agents for Making Tax Digital for Income Tax",
   "date": "2026-12-22T13:30:29Z",
   "url": "https://www.gov.uk/guidance/choose-agents-for-making-tax-digital-for-income-tax",
@@ -150,28 +210,10 @@
   "source": "HMRC"
  },
  {
-  "title": "23. Unincorporated associations and clubs, and payment of Corporation Tax",
-  "date": "2026-12-22T07:45:26Z",
-  "url": "https://www.gov.uk/guidance/insolvency-practitioner-s-handbook/23-unincorporated-associations-and-clubs-and-payment-of-corporation-tax",
-  "source": "HMRC"
- },
- {
-  "title": "Guidance: Currency exchange rates when claiming Carbon Price Relief on Carbon Border Adjustment Mechanism (CBAM) goods",
-  "date": "2026-12-22T07:34:22Z",
-  "url": "https://www.gov.uk/government/publications/currency-exchange-rates-when-claiming-carbon-price-relief-on-carbon-border-adjustment-mechanism-cbam-goods",
-  "source": "HMRC"
- },
- {
   "title": "Accredited official statistics: Public sector finances bulletin",
   "date": "2026-12-22T07:00:03Z",
   "url": "https://www.gov.uk/government/statistics/public-sector-finances-bulletin",
   "source": "HM Treasury"
- },
- {
-  "title": "Accredited official statistics: HMRC tax receipts and National Insurance contributions for the UK",
-  "date": "2026-12-22T07:00:03Z",
-  "url": "https://www.gov.uk/government/statistics/hmrc-tax-and-nics-receipts-for-the-uk",
-  "source": "HMRC"
  },
  {
   "title": "Guidance: Correspondence Privacy Notice",
@@ -225,48 +267,6 @@
   "title": "Regulation: Carbon Border Adjustment Mechanism: force of law notices and reference document",
   "date": "2026-12-18T11:08:35Z",
   "url": "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-force-of-law-notice-and-reference-document",
-  "source": "HM Treasury"
- },
- {
-  "title": "Guidance: Carbon Capture, Usage, and Storage decommissioning fund guidance",
-  "date": "2026-12-18T11:04:05Z",
-  "url": "https://www.gov.uk/government/publications/carbon-capture-usage-and-storage-decommissioning-fund-guidance",
-  "source": "Energy Security & Net Zero"
- },
- {
-  "title": "Correspondence: DAO 10/26 Accounts Directions 2026-27",
-  "date": "2026-12-18T10:10:46Z",
-  "url": "https://www.gov.uk/government/publications/dao-1026-accounts-directions-2026-27",
-  "source": "HM Treasury"
- },
- {
-  "title": "Accredited official statistics: Road fuel prices: 20 December 2027",
-  "date": "2026-12-18T10:08:19Z",
-  "url": "https://www.gov.uk/government/statistics/announcements/road-fuel-prices-20-december-2027",
-  "source": "Energy Security & Net Zero"
- },
- {
-  "title": "Accredited official statistics: Road fuel prices: 13 December 2027",
-  "date": "2026-12-18T10:08:06Z",
-  "url": "https://www.gov.uk/government/statistics/announcements/road-fuel-prices-13-december-2027",
-  "source": "Energy Security & Net Zero"
- },
- {
-  "title": "Accredited official statistics: Road fuel prices: 6 December 2027",
-  "date": "2026-12-18T10:07:57Z",
-  "url": "https://www.gov.uk/government/statistics/announcements/road-fuel-prices-6-december-2027",
-  "source": "Energy Security & Net Zero"
- },
- {
-  "title": "Policy paper: DESNZ small and medium-sized enterprise (SME) action plan: 2025 to 2028",
-  "date": "2026-12-18T10:06:12Z",
-  "url": "https://www.gov.uk/government/publications/desnz-small-and-medium-sized-enterprise-sme-action-plan-2025-to-2028",
-  "source": "Energy Security & Net Zero"
- },
- {
-  "title": "Guidance: Government Financial Reporting Manual: 2026-27",
-  "date": "2026-12-18T10:03:11Z",
-  "url": "https://www.gov.uk/government/publications/government-financial-reporting-manual-2026-27",
   "source": "HM Treasury"
  }
 ]
