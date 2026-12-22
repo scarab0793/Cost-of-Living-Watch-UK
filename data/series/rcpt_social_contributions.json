@@ -16,8 +16,8 @@
   "1990",
   "2025"
  ],
- "source_release": "20-11-2026",
- "next_release": "22 December 2026",
+ "source_release": "22-12-2026",
+ "next_release": "22 January 2027",
  "warnings": [],
  "values": {
   "1990": 34457.0,
@@ -59,10 +59,10 @@
  },
  "partial": {
   "2026": {
-   "mean": 17692.6,
-   "months": 10,
-   "last": "2026-10"
+   "mean": 17668.636364,
+   "months": 11,
+   "last": "2026-11"
   }
  },
- "last_updated": "2026-11-20"
+ "last_updated": "2026-12-22"
 }

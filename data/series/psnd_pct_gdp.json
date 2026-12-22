@@ -16,8 +16,8 @@
   "1993",
   "2025"
  ],
- "source_release": "20-11-2026",
- "next_release": "22 December 2026",
+ "source_release": "22-12-2026",
+ "next_release": "22 January 2027",
  "warnings": [],
  "values": {
   "1993": 29.7,
@@ -52,14 +52,14 @@
   "2022": 92.6,
   "2023": 95.2,
   "2024": 94.1,
-  "2025": 94.2
+  "2025": 94.1
  },
  "partial": {
   "2026": {
-   "mean": 93.82,
-   "months": 10,
-   "last": "2026-10"
+   "mean": 93.881818,
+   "months": 11,
+   "last": "2026-11"
   }
  },
- "last_updated": "2026-11-20"
+ "last_updated": "2026-12-22"
 }
