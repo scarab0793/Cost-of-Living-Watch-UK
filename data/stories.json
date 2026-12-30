@@ -1,5 +1,23 @@
 [
  {
+  "title": "Guidance: Data Element 2/3: Documents and Other Reference Codes (Union) of the Customs Declaration Service (CDS)",
+  "date": "2026-12-30T15:59:50Z",
+  "url": "https://www.gov.uk/government/publications/data-element-23-documents-and-other-reference-codes-union-of-the-customs-declaration-service-cds",
+  "source": "HMRC"
+ },
+ {
+  "title": "Commission Implementing Regulation (EU) 2026/2646 — Various Amended and Repealed Regulations (Tariff notice 14)",
+  "date": "2026-12-30T15:10:49Z",
+  "url": "https://www.gov.uk/guidance/commission-implementing-regulation-eu-20262646-various-amended-and-repealed-regulations-tariff-notice-14",
+  "source": "HMRC"
+ },
+ {
+  "title": "Check if a business is registered for money laundering supervision",
+  "date": "2026-12-30T14:20:29Z",
+  "url": "https://www.gov.uk/guidance/money-laundering-regulations-supervised-business-register",
+  "source": "HMRC"
+ },
+ {
   "title": "Guidance: Report Pillar 2 top-up taxes: service availability and issues",
   "date": "2026-12-30T11:19:04Z",
   "url": "https://www.gov.uk/government/publications/report-pillar-2-top-up-taxes-service-availability-and-issues",
@@ -123,24 +141,6 @@
   "title": "Statutory guidance: Reference Documents for The Customs Tariff (Preferential Trade Arrangements) (EU Exit) Regulations 2020",
   "date": "2026-12-24T12:34:52Z",
   "url": "https://www.gov.uk/government/publications/reference-documents-for-the-customs-tariff-preferential-trade-arrangements-eu-exit-regulations-2020",
-  "source": "HMRC"
- },
- {
-  "title": "Notice: Temporary Registered Consignees (Excise Notice 204a)",
-  "date": "2026-12-24T08:55:14Z",
-  "url": "https://www.gov.uk/government/publications/temporary-registered-consignees-excise-notice-204a",
-  "source": "HMRC"
- },
- {
-  "title": "Software developers providing customs declaration software",
-  "date": "2026-12-23T15:08:43Z",
-  "url": "https://www.gov.uk/guidance/list-of-software-developers-providing-customs-declaration-support",
-  "source": "HMRC"
- },
- {
-  "title": "Software developers providing entry summary declaration support",
-  "date": "2026-12-23T13:15:10Z",
-  "url": "https://www.gov.uk/guidance/software-developers-providing-entry-summary-declaration-support",
   "source": "HMRC"
  },
  {
