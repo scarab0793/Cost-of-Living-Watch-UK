@@ -1,5 +1,47 @@
 [
  {
+  "title": "Corporate Intangibles Research and Development Manual",
+  "date": "2026-12-31T14:03:31Z",
+  "url": "https://www.gov.uk/hmrc-internal-manuals/corporate-intangibles-research-and-development-manual",
+  "source": "HMRC"
+ },
+ {
+  "title": "Reporting Class 1A National Insurance contributions",
+  "date": "2026-12-31T13:41:03Z",
+  "url": "https://www.gov.uk/guidance/draft-guidance-and-legislation-to-aid-preparation-for-reporting-benefits-in-kind-in-real-time/reporting-class-1a-national-insurance-contributions",
+  "source": "HMRC"
+ },
+ {
+  "title": "Mandatory payrolling of benefits in kind and expenses — interim guidance and legislation",
+  "date": "2026-12-31T13:41:03Z",
+  "url": "https://www.gov.uk/guidance/draft-guidance-and-legislation-to-aid-preparation-for-reporting-benefits-in-kind-in-real-time",
+  "source": "HMRC"
+ },
+ {
+  "title": "If you disagree with HMRC's decision about your tax adviser registration",
+  "date": "2026-12-31T11:48:55Z",
+  "url": "https://www.gov.uk/guidance/if-you-disagree-with-hmrcs-decision-about-your-tax-adviser-registration",
+  "source": "HMRC"
+ },
+ {
+  "title": "Applications for ISA manager status",
+  "date": "2026-12-31T11:29:49Z",
+  "url": "https://www.gov.uk/guidance/apply-to-be-an-isa-manager",
+  "source": "HMRC"
+ },
+ {
+  "title": "Check genuine HMRC contact that uses more than one communication method",
+  "date": "2026-12-31T10:52:23Z",
+  "url": "https://www.gov.uk/guidance/check-genuine-hmrc-contact-that-uses-more-than-one-communication-method",
+  "source": "HMRC"
+ },
+ {
+  "title": "Correspondence: Edition 10: Making Tax Digital for Income Tax — software developer newsletter",
+  "date": "2026-12-31T09:35:19Z",
+  "url": "https://www.gov.uk/government/publications/edition-10-making-tax-digital-for-income-tax-software-developer-newsletter",
+  "source": "HMRC"
+ },
+ {
   "title": "Guidance: Data Element 2/3: Documents and Other Reference Codes (Union) of the Customs Declaration Service (CDS)",
   "date": "2026-12-30T15:59:50Z",
   "url": "https://www.gov.uk/government/publications/data-element-23-documents-and-other-reference-codes-union-of-the-customs-declaration-service-cds",
@@ -78,28 +120,10 @@
   "source": "HMRC"
  },
  {
-  "title": "Corporate report: HMRC's engagement forums",
-  "date": "2026-12-29T13:39:40Z",
-  "url": "https://www.gov.uk/government/publications/hmrcs-engagement-forums",
-  "source": "HMRC"
- },
- {
   "title": "Great British Energy solar panels cut bills for NHS",
   "date": "2026-12-29T11:51:51Z",
   "url": "https://www.gov.uk/government/news/great-british-energy-solar-panels-cut-bills-for-nhs",
   "source": "Energy Security & Net Zero"
- },
- {
-  "title": "Use the New Computerised Transit System",
-  "date": "2026-12-29T11:51:03Z",
-  "url": "https://www.gov.uk/guidance/using-the-new-computerised-transit-system-to-move-goods-across-the-eu-and-efta-countries",
-  "source": "HMRC"
- },
- {
-  "title": "Thousands wrap up their tax returns over Christmas",
-  "date": "2026-12-29T10:59:15Z",
-  "url": "https://www.gov.uk/government/news/thousands-wrap-up-their-tax-returns-over-christmas",
-  "source": "HMRC"
  },
  {
   "title": "Guidance: Maritime Services Ban and Oil Price Cap: licences and reporting forms",
@@ -114,34 +138,16 @@
   "source": "HM Treasury"
  },
  {
-  "title": "Apply for a certificate of residence or letter of confirmation",
-  "date": "2026-12-29T10:45:12Z",
-  "url": "https://www.gov.uk/guidance/apply-for-a-certificate-of-residence-or-letter-of-confirmation",
-  "source": "HMRC"
- },
- {
-  "title": "Impact assessment: Cryptoassets Reporting Framework (CARF)",
-  "date": "2026-12-29T09:30:05Z",
-  "url": "https://www.gov.uk/government/publications/cryptoassets-reporting-framework-carf",
-  "source": "HMRC"
- },
- {
   "title": "A greener and more resilient Britain in 2026: New bathing waters, record rooftop solar and flood defences",
   "date": "2026-12-28T00:01:02Z",
   "url": "https://www.gov.uk/government/news/a-greener-and-more-resilient-britain-in-2026-new-bathing-waters-record-rooftop-solar-and-flood-defences",
   "source": "Energy Security & Net Zero"
  },
  {
-  "title": "Cryptoassets Manual",
-  "date": "2026-12-24T14:03:38Z",
-  "url": "https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual",
-  "source": "HMRC"
- },
- {
   "title": "Statutory guidance: Reference Documents for The Customs Tariff (Preferential Trade Arrangements) (EU Exit) Regulations 2020",
   "date": "2026-12-24T12:34:52Z",
   "url": "https://www.gov.uk/government/publications/reference-documents-for-the-customs-tariff-preferential-trade-arrangements-eu-exit-regulations-2020",
-  "source": "HMRC"
+  "source": "HM Treasury"
  },
  {
   "title": "Notice: UK ETS allocation table for operators of installations",
@@ -262,11 +268,5 @@
   "date": "2026-12-21T10:00:00Z",
   "url": "https://www.gov.uk/government/publications/recommendations-for-the-prudential-regulation-committee-2026-response",
   "source": "HM Treasury"
- },
- {
-  "title": "Enabling interoperable electric vehicle (EV) smart charging and vehicle-to-grid (V2G) technology",
-  "date": "2026-12-21T09:30:00Z",
-  "url": "https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology",
-  "source": "Energy Security & Net Zero"
  }
 ]
