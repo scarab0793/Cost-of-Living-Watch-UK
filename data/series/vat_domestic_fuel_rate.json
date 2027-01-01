@@ -9,7 +9,7 @@
  "next_release": "Manual: update when the rate changes",
  "warnings": [],
  "partial": {},
- "last_updated": "2026-12-31",
+ "last_updated": "2027-01-01",
  "unit": "%",
  "source_id": "https://www.legislation.gov.uk/ukpga/1994/23/section/2 ; https://en.wikipedia.org/wiki/Value-added_tax_in_the_United_Kingdom (secondary, cites BBC and HMRC)",
  "limitations": "Hand-curated, not downloaded automatically. Zero-rated and reduced-rate goods other than domestic fuel and power are not modelled. Exact start day of the April 1994 domestic-fuel VAT is assumed to be 1 April.",
@@ -52,11 +52,12 @@
   "2023": 5.0,
   "2024": 5.0,
   "2025": 5.0,
-  "2026": 5.0
+  "2026": 5.0,
+  "2027": 5.0
  },
  "coverage": [
   "1990",
-  "2026"
+  "2027"
  ],
  "methodology": "Effective dates: 1979-06-18 0.0%; 1994-04-01 8.0%; 1997-09-01 5.0%."
 }
